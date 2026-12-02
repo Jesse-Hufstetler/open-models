@@ -1,5 +1,5 @@
 {
- "fetched": "2026-11-30T19:25:27.634Z",
+ "fetched": "2026-12-02T02:51:18.873Z",
  "source": "Epoch AI (CC BY 4.0)",
  "eci": [
   {
@@ -1601,6 +1601,10 @@
   {
    "name": "gemini-4-hydrogen_xhigh",
    "v": 96.78030303030303
+  },
+  {
+   "name": "seed-1.8_high",
+   "v": 81.06060606060606
   },
   {
    "name": "claude-fable-5-2_max",
