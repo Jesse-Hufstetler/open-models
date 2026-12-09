@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-08T18:40:28.142Z",
+ "fetched": "2026-12-09T21:14:08.646Z",
  "source": "Epoch AI (CC BY 4.0)",
  "eci": [
   {
@@ -1614,7 +1614,7 @@
   },
   {
    "name": "inkling-2-mini_xhigh",
-   "v": 86.80555555555556
+   "v": 86.93181818181817
   },
   {
    "name": "qwen4-max_xhigh",
