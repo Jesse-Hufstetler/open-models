@@ -1,5 +1,12 @@
 [
  {
+  "org": "Amazon",
+  "count": 1,
+  "examples": [
+   "Amazon Ergo"
+  ]
+ },
+ {
   "org": "Baichuan",
   "count": 2,
   "examples": [
@@ -52,11 +59,11 @@
  },
  {
   "org": "Thinking Machines",
-  "count": 3,
+  "count": 4,
   "examples": [
+   "Inkling 2 Small",
    "Inkling 2 Mini",
-   "Inkling-Small",
-   "Inkling"
+   "Inkling-Small"
   ]
  }
 ]

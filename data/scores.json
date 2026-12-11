@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-10T22:57:54.842Z",
+ "fetched": "2026-12-11T23:40:33.241Z",
  "source": "Artificial Analysis",
  "models": [
   {
@@ -20,7 +20,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 207
+   "tps": null
   },
   {
    "name": "MiMo-V2.5-Pro (Reasoning)",
@@ -50,7 +50,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 122
+   "tps": null
   },
   {
    "name": "MiniMax-M4 (Max)",
@@ -60,7 +60,7 @@
    "intelligence": 47,
    "coding": null,
    "agentic": null,
-   "tps": 77
+   "tps": null
   },
   {
    "name": "Mercury 2",
@@ -70,7 +70,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 476
+   "tps": null
   },
   {
    "name": "Qwen3.5 Omni Plus",
@@ -80,7 +80,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 72
+   "tps": null
   },
   {
    "name": "Nova 2.0 Omni (Medium)",
@@ -100,7 +100,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 115
+   "tps": null
   },
   {
    "name": "Qwen3.5 122B A10B (Non-reasoning)",
@@ -110,7 +110,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 140
+   "tps": null
   },
   {
    "name": "Gemma 4 12B (Non-reasoning)",
@@ -130,7 +130,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 193
+   "tps": null
   },
   {
    "name": "Claude 3.5 Haiku",
@@ -170,7 +170,7 @@
    "intelligence": 31,
    "coding": null,
    "agentic": null,
-   "tps": 101
+   "tps": null
   },
   {
    "name": "Qwen2.5 Coder Instruct 32B",
@@ -220,7 +220,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 128
+   "tps": null
   },
   {
    "name": "Muse Spark 1.2 (Xhigh)",
@@ -230,7 +230,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 345
+   "tps": null
   },
   {
    "name": "GPT-5.6 Luna (Low)",
@@ -240,7 +240,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 114
+   "tps": null
   },
   {
    "name": "Claude Fable 5.1 (Low, Default Fallback)",
@@ -250,7 +250,7 @@
    "intelligence": 39,
    "coding": null,
    "agentic": null,
-   "tps": 55
+   "tps": null
   },
   {
    "name": "Mistral Medium 3.1",
@@ -270,7 +270,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 289
+   "tps": null
   },
   {
    "name": "Gemini 2.5 Pro Preview (May' 25)",
@@ -320,7 +320,7 @@
    "intelligence": 14,
    "coding": null,
    "agentic": null,
-   "tps": 176
+   "tps": null
   },
   {
    "name": "GPT-5.6 Sol (Low)",
@@ -330,7 +330,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 106
+   "tps": null
   },
   {
    "name": "GPT-6.1 Sol (Xhigh)",
@@ -340,7 +340,7 @@
    "intelligence": 52,
    "coding": null,
    "agentic": null,
-   "tps": 46
+   "tps": null
   },
   {
    "name": "Qwen3 Coder 480B A35B Instruct",
@@ -350,7 +350,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 102
+   "tps": null
   },
   {
    "name": "Gemini 3.5 Flash-Lite",
@@ -360,7 +360,7 @@
    "intelligence": 12,
    "coding": null,
    "agentic": null,
-   "tps": 434
+   "tps": null
   },
   {
    "name": "Step 5 Preview",
@@ -370,7 +370,7 @@
    "intelligence": 29,
    "coding": null,
    "agentic": null,
-   "tps": 107
+   "tps": null
   },
   {
    "name": "Nemotron 3.5 Bolt E4B (Q4_K_M) (64K Context)",
@@ -410,7 +410,7 @@
    "intelligence": 44,
    "coding": null,
    "agentic": null,
-   "tps": 136
+   "tps": null
   },
   {
    "name": "Claude 3.5 Sonnet (Oct '24)",
@@ -440,7 +440,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 96
+   "tps": null
   },
   {
    "name": "Grok Build 0.1 0616",
@@ -470,7 +470,7 @@
    "intelligence": 56,
    "coding": null,
    "agentic": null,
-   "tps": 75
+   "tps": null
   },
   {
    "name": "ERNIE 5.5 Flash Preview",
@@ -480,7 +480,17 @@
    "intelligence": 31,
    "coding": null,
    "agentic": null,
-   "tps": 238
+   "tps": null
+  },
+  {
+   "name": "GPT-6.3 Astra (Low)",
+   "slug": "gpt-6-3-astra-low",
+   "creator": "OpenAI",
+   "released": "2026-12-11",
+   "intelligence": 43,
+   "coding": null,
+   "agentic": null,
+   "tps": null
   },
   {
    "name": "GPT-6.1 Terra (Non-reasoning)",
@@ -490,7 +500,7 @@
    "intelligence": 30,
    "coding": null,
    "agentic": null,
-   "tps": 65
+   "tps": null
   },
   {
    "name": "Gemini 4 Carbon (Medium)",
@@ -500,7 +510,7 @@
    "intelligence": 58,
    "coding": null,
    "agentic": null,
-   "tps": 94
+   "tps": null
   },
   {
    "name": "Nova 2.0 Pro Preview (Medium)",
@@ -510,7 +520,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 117
+   "tps": null
   },
   {
    "name": "Inkling (Xhigh)",
@@ -520,7 +530,7 @@
    "intelligence": 13,
    "coding": null,
    "agentic": null,
-   "tps": 126
+   "tps": null
   },
   {
    "name": "Kimi K2.6 (Reasoning)",
@@ -530,7 +540,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 43
+   "tps": null
   },
   {
    "name": "DeepSeek R1 (Jan '25)",
@@ -540,7 +550,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 156
+   "tps": null
   },
   {
    "name": "DeepSeek R1 Distill Llama 8B",
@@ -570,7 +580,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 58
+   "tps": null
   },
   {
    "name": "LFM2 1.2B",
@@ -590,7 +600,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 39
+   "tps": null
   },
   {
    "name": "Magistral Small 1",
@@ -630,7 +640,7 @@
    "intelligence": 27,
    "coding": null,
    "agentic": null,
-   "tps": 37
+   "tps": null
   },
   {
    "name": "LFM 40B",
@@ -650,7 +660,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 59
+   "tps": null
   },
   {
    "name": "Mistral Small 4 (Non-reasoning)",
@@ -660,7 +670,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 141
+   "tps": null
   },
   {
    "name": "Claude Opus 5 (Xhigh)",
@@ -670,7 +680,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 51
+   "tps": null
   },
   {
    "name": "Claude 3.7 Sonnet (Reasoning)",
@@ -690,7 +700,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 65
+   "tps": null
   },
   {
    "name": "MiMo-V2-Flash (Feb 2026)",
@@ -730,7 +740,7 @@
    "intelligence": 14,
    "coding": null,
    "agentic": null,
-   "tps": 240
+   "tps": null
   },
   {
    "name": "gpt-oss-20b (Low)",
@@ -740,7 +750,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 254
+   "tps": null
   },
   {
    "name": "Qwen3.5 27B (Reasoning)",
@@ -750,7 +760,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 23
+   "tps": null
   },
   {
    "name": "o3",
@@ -760,7 +770,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 151
+   "tps": null
   },
   {
    "name": "Gemini 1.5 Pro (May '24)",
@@ -780,7 +790,7 @@
    "intelligence": 40,
    "coding": null,
    "agentic": null,
-   "tps": 141
+   "tps": null
   },
   {
    "name": "Quasar 1.2 358B (Max, Based on GLM-5.3)",
@@ -790,7 +800,7 @@
    "intelligence": 23,
    "coding": null,
    "agentic": null,
-   "tps": 151
+   "tps": null
   },
   {
    "name": "MAI Code 2",
@@ -830,7 +840,7 @@
    "intelligence": 28,
    "coding": null,
    "agentic": null,
-   "tps": 62
+   "tps": null
   },
   {
    "name": "GPT-6 Luna (Xhigh)",
@@ -840,7 +850,7 @@
    "intelligence": 23,
    "coding": null,
    "agentic": null,
-   "tps": 162
+   "tps": null
   },
   {
    "name": "DeepSeek V3.1 (Reasoning)",
@@ -850,7 +860,17 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 109
+   "tps": null
+  },
+  {
+   "name": "Qwen4 35B A3B (High)",
+   "slug": "qwen4-35b-a3b-high",
+   "creator": "Alibaba",
+   "released": "2026-12-04",
+   "intelligence": 23,
+   "coding": null,
+   "agentic": null,
+   "tps": null
   },
   {
    "name": "Llama 3.3 Nemotron Super 49B v1 (Reasoning)",
@@ -870,7 +890,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 122
+   "tps": null
   },
   {
    "name": "Mistral Large 2 (Jul '24)",
@@ -878,6 +898,16 @@
    "creator": "Mistral",
    "released": "2024-07-24",
    "intelligence": null,
+   "coding": null,
+   "agentic": null,
+   "tps": null
+  },
+  {
+   "name": "GPT-6.3 Astra (Max)",
+   "slug": "gpt-6-3-astra",
+   "creator": "OpenAI",
+   "released": "2026-12-11",
+   "intelligence": 64,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -920,7 +950,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 293
+   "tps": null
   },
   {
    "name": "Hermes 3 - Llama-3.1 70B",
@@ -940,7 +970,7 @@
    "intelligence": 3,
    "coding": null,
    "agentic": null,
-   "tps": 312
+   "tps": null
   },
   {
    "name": "Sonar Reasoning Pro",
@@ -960,7 +990,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 74
+   "tps": null
   },
   {
    "name": "Mistral Medium",
@@ -980,7 +1010,7 @@
    "intelligence": 55,
    "coding": null,
    "agentic": null,
-   "tps": 52
+   "tps": null
   },
   {
    "name": "Nova 2.0 Omni (Non-reasoning)",
@@ -1020,7 +1050,7 @@
    "intelligence": 30,
    "coding": null,
    "agentic": null,
-   "tps": 160
+   "tps": null
   },
   {
    "name": "Grok 4.7 (Low)",
@@ -1030,7 +1060,7 @@
    "intelligence": 31,
    "coding": null,
    "agentic": null,
-   "tps": 100
+   "tps": null
   },
   {
    "name": "Claude Opus 5 (Low)",
@@ -1040,7 +1070,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 51
+   "tps": null
   },
   {
    "name": "Qwen3.5 9B (Non-reasoning)",
@@ -1050,7 +1080,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 155
+   "tps": null
   },
   {
    "name": "Mistral 7B Instruct",
@@ -1070,7 +1100,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 416
+   "tps": null
   },
   {
    "name": "Gemma 3 4B Instruct",
@@ -1090,7 +1120,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 130
+   "tps": null
   },
   {
    "name": "MiMo-V2.5",
@@ -1130,7 +1160,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 353
+   "tps": null
   },
   {
    "name": "Claude Sonnet 5 (Max)",
@@ -1140,7 +1170,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 77
+   "tps": null
   },
   {
    "name": "Grok 3",
@@ -1180,7 +1210,17 @@
    "intelligence": 30,
    "coding": null,
    "agentic": null,
-   "tps": 44
+   "tps": null
+  },
+  {
+   "name": "GPT-6.3 Astra (Xhigh)",
+   "slug": "gpt-6-3-astra-xhigh",
+   "creator": "OpenAI",
+   "released": "2026-12-11",
+   "intelligence": 62,
+   "coding": null,
+   "agentic": null,
+   "tps": null
   },
   {
    "name": "Claude Opus 4.5 (Reasoning)",
@@ -1190,7 +1230,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 48
+   "tps": null
   },
   {
    "name": "Grok 4.6 (Medium)",
@@ -1200,7 +1240,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 88
+   "tps": null
   },
   {
    "name": "Claude Sonnet 5.5 (High, Default Fallback)",
@@ -1210,7 +1250,7 @@
    "intelligence": 41,
    "coding": null,
    "agentic": null,
-   "tps": 98
+   "tps": null
   },
   {
    "name": "Qwen3 Next 80B A3B Instruct",
@@ -1220,7 +1260,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 178
+   "tps": null
   },
   {
    "name": "Llama Nemotron Super 49B v1.5 (Non-reasoning)",
@@ -1240,7 +1280,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 93
+   "tps": null
   },
   {
    "name": "Gemini 2.5 Pro",
@@ -1250,7 +1290,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 120
+   "tps": null
   },
   {
    "name": "Grok 4.7 (High)",
@@ -1260,7 +1300,7 @@
    "intelligence": 35,
    "coding": null,
    "agentic": null,
-   "tps": 100
+   "tps": null
   },
   {
    "name": "MiniMax-M2.1",
@@ -1280,7 +1320,7 @@
    "intelligence": 19,
    "coding": null,
    "agentic": null,
-   "tps": 98
+   "tps": null
   },
   {
    "name": "Mistral Large 4 (Medium)",
@@ -1290,7 +1330,7 @@
    "intelligence": 23,
    "coding": null,
    "agentic": null,
-   "tps": 101
+   "tps": null
   },
   {
    "name": "GPT-6.2 Sol (Xhigh)",
@@ -1300,7 +1340,7 @@
    "intelligence": 56,
    "coding": null,
    "agentic": null,
-   "tps": 58
+   "tps": null
   },
   {
    "name": "Grok 2 (Dec '24)",
@@ -1330,7 +1370,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 106
+   "tps": null
   },
   {
    "name": "Nemotron 3.5 Lightning",
@@ -1340,7 +1380,7 @@
    "intelligence": 6,
    "coding": null,
    "agentic": null,
-   "tps": 344
+   "tps": null
   },
   {
    "name": "GLM-5.4 (Low)",
@@ -1350,7 +1390,7 @@
    "intelligence": 31,
    "coding": null,
    "agentic": null,
-   "tps": 107
+   "tps": null
   },
   {
    "name": "Qwen3 4B 2507 (Reasoning)",
@@ -1390,7 +1430,7 @@
    "intelligence": 2,
    "coding": null,
    "agentic": null,
-   "tps": 378
+   "tps": null
   },
   {
    "name": "Gemini 4 Neon (Medium)",
@@ -1400,7 +1440,7 @@
    "intelligence": 55,
    "coding": null,
    "agentic": null,
-   "tps": 136
+   "tps": null
   },
   {
    "name": "Qwen3 1.7B (Non-reasoning)",
@@ -1430,7 +1470,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 71
+   "tps": null
   },
   {
    "name": "Phi-4 Multimodal Instruct",
@@ -1470,7 +1510,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 61
+   "tps": null
   },
   {
    "name": "o3-mini",
@@ -1500,7 +1540,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 43
+   "tps": null
   },
   {
    "name": "Ling-2.6-1T",
@@ -1530,7 +1570,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 171
+   "tps": null
   },
   {
    "name": "Command A+",
@@ -1540,7 +1580,7 @@
    "intelligence": 6,
    "coding": null,
    "agentic": null,
-   "tps": 179
+   "tps": null
   },
   {
    "name": "GPT-6 Astra (Max)",
@@ -1550,7 +1590,7 @@
    "intelligence": 57,
    "coding": null,
    "agentic": null,
-   "tps": 51
+   "tps": null
   },
   {
    "name": "Claude Opus 5.5 (Max, Default Fallback)",
@@ -1560,7 +1600,7 @@
    "intelligence": 59,
    "coding": null,
    "agentic": null,
-   "tps": 96
+   "tps": null
   },
   {
    "name": "EXAONE 4.0 32B (Non-reasoning)",
@@ -1580,7 +1620,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 45
+   "tps": null
   },
   {
    "name": "G9v3-3B",
@@ -1620,7 +1660,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 58
+   "tps": null
   },
   {
    "name": "LingSante-3.1-flash",
@@ -1650,7 +1690,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 55
+   "tps": null
   },
   {
    "name": "Olmo 3 7B Think",
@@ -1700,7 +1740,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 281
+   "tps": null
   },
   {
    "name": "Sarvam M (Reasoning, Based on Mistral Small 3.1)",
@@ -1720,7 +1760,7 @@
    "intelligence": 25,
    "coding": null,
    "agentic": null,
-   "tps": 94
+   "tps": null
   },
   {
    "name": "Qwen2.5 Turbo",
@@ -1750,7 +1790,7 @@
    "intelligence": 10,
    "coding": null,
    "agentic": null,
-   "tps": 65
+   "tps": null
   },
   {
    "name": "Mistral Small (Feb '24)",
@@ -1770,7 +1810,7 @@
    "intelligence": 25,
    "coding": null,
    "agentic": null,
-   "tps": 220
+   "tps": null
   },
   {
    "name": "GPT-6 Luna (Medium)",
@@ -1780,7 +1820,7 @@
    "intelligence": 18,
    "coding": null,
    "agentic": null,
-   "tps": 153
+   "tps": null
   },
   {
    "name": "INTELLECT-3 (Based on GLM-4.5-Air)",
@@ -1800,7 +1840,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 149
+   "tps": null
   },
   {
    "name": "MiniMax M1 40k",
@@ -1820,7 +1860,7 @@
    "intelligence": 41,
    "coding": null,
    "agentic": null,
-   "tps": 102
+   "tps": null
   },
   {
    "name": "GPT-5.4 mini (Medium)",
@@ -1830,7 +1870,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 174
+   "tps": null
   },
   {
    "name": "Olmo 3.1 32B Think",
@@ -1850,7 +1890,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 55
+   "tps": null
   },
   {
    "name": "Nex-N2-Pro (Based on Qwen3.5-397B-A17B)",
@@ -1870,7 +1910,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 166
+   "tps": null
   },
   {
    "name": "Claude Fable 5.1 (Medium, Default Fallback)",
@@ -1880,7 +1920,7 @@
    "intelligence": 43,
    "coding": null,
    "agentic": null,
-   "tps": 56
+   "tps": null
   },
   {
    "name": "GPT-6.1 Sol (High)",
@@ -1890,7 +1930,7 @@
    "intelligence": 50,
    "coding": null,
    "agentic": null,
-   "tps": 47
+   "tps": null
   },
   {
    "name": "Command A",
@@ -1900,7 +1940,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 48
+   "tps": null
   },
   {
    "name": "LFM2.5-VL-1.6B",
@@ -1960,7 +2000,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 118
+   "tps": null
   },
   {
    "name": "Claude Fable 5.1 (Max, Default Fallback)",
@@ -1970,7 +2010,7 @@
    "intelligence": 49,
    "coding": null,
    "agentic": null,
-   "tps": 68
+   "tps": null
   },
   {
    "name": "Mixtral 8x7B Instruct",
@@ -1980,7 +2020,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 27
+   "tps": null
   },
   {
    "name": "Molmo2-8B",
@@ -2000,7 +2040,17 @@
    "intelligence": 41,
    "coding": null,
    "agentic": null,
-   "tps": 78
+   "tps": null
+  },
+  {
+   "name": "GPT-6.3 Astra (Persistent)",
+   "slug": "gpt-6-3-astra-persistent",
+   "creator": "OpenAI",
+   "released": "2026-12-11",
+   "intelligence": 63,
+   "coding": null,
+   "agentic": null,
+   "tps": null
   },
   {
    "name": "Mistral Small 4 (Reasoning)",
@@ -2010,7 +2060,7 @@
    "intelligence": 4,
    "coding": null,
    "agentic": null,
-   "tps": 151
+   "tps": null
   },
   {
    "name": "Qwen3.5 0.8B (Non-reasoning)",
@@ -2030,7 +2080,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 69
+   "tps": null
   },
   {
    "name": "Claude Opus 4.5 (Non-reasoning)",
@@ -2040,7 +2090,17 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 47
+   "tps": null
+  },
+  {
+   "name": "Qwen4 35B A3B (Low)",
+   "slug": "qwen4-35b-a3b-low",
+   "creator": "Alibaba",
+   "released": "2026-12-04",
+   "intelligence": 23,
+   "coding": null,
+   "agentic": null,
+   "tps": null
   },
   {
    "name": "Claude Haiku 5.5 (Xhigh)",
@@ -2050,7 +2110,7 @@
    "intelligence": 35,
    "coding": null,
    "agentic": null,
-   "tps": 184
+   "tps": null
   },
   {
    "name": "Qwen Chat 72B",
@@ -2080,7 +2140,7 @@
    "intelligence": 24,
    "coding": null,
    "agentic": null,
-   "tps": 115
+   "tps": null
   },
   {
    "name": "Claude Haiku 5.5 (Low)",
@@ -2090,7 +2150,7 @@
    "intelligence": 19,
    "coding": null,
    "agentic": null,
-   "tps": 153
+   "tps": null
   },
   {
    "name": "GLM-4.6V (Non-reasoning)",
@@ -2160,7 +2220,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 37
+   "tps": null
   },
   {
    "name": "Mistral Small 3.2",
@@ -2170,7 +2230,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 56
+   "tps": null
   },
   {
    "name": "DeepSeek V3 (Dec '24)",
@@ -2180,7 +2240,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 30
+   "tps": null
   },
   {
    "name": "Claude Opus 5.5 (Low, Default Fallback)",
@@ -2190,7 +2250,7 @@
    "intelligence": 35,
    "coding": null,
    "agentic": null,
-   "tps": 75
+   "tps": null
   },
   {
    "name": "Kimi K2",
@@ -2200,7 +2260,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 102
+   "tps": null
   },
   {
    "name": "DeepSeek R1 Distill Qwen 1.5B",
@@ -2240,7 +2300,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 47
+   "tps": null
   },
   {
    "name": "Sarvam 105B (High)",
@@ -2250,7 +2310,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 341
+   "tps": null
   },
   {
    "name": "Llama 3.1 Instruct 405B",
@@ -2280,7 +2340,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 155
+   "tps": null
   },
   {
    "name": "JT-4.1 Flash 236B A21B 0709 (Reasoning)",
@@ -2330,7 +2390,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 100
+   "tps": null
   },
   {
    "name": "Gemini 4 Argon (Medium)",
@@ -2340,7 +2400,7 @@
    "intelligence": 48,
    "coding": null,
    "agentic": null,
-   "tps": 67
+   "tps": null
   },
   {
    "name": "Mistral Large 3",
@@ -2350,7 +2410,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 85
+   "tps": null
   },
   {
    "name": "GPT-5.4 (Non-reasoning)",
@@ -2360,7 +2420,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 62
+   "tps": null
   },
   {
    "name": "GPT-5.2 (Xhigh)",
@@ -2370,7 +2430,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 71
+   "tps": null
   },
   {
    "name": "Apertus 70B Instruct",
@@ -2420,7 +2480,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 56
+   "tps": null
   },
   {
    "name": "Grok-1",
@@ -2460,7 +2520,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 90
+   "tps": null
   },
   {
    "name": "Gemini 3.5 Flash (Medium)",
@@ -2470,7 +2530,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 192
+   "tps": null
   },
   {
    "name": "Claude 4 Opus (Non-reasoning)",
@@ -2500,7 +2560,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 22
+   "tps": null
   },
   {
    "name": "Mistral Large 2 (Nov '24)",
@@ -2520,7 +2580,7 @@
    "intelligence": 17,
    "coding": null,
    "agentic": null,
-   "tps": 55
+   "tps": null
   },
   {
    "name": "PALM-2",
@@ -2570,7 +2630,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 126
+   "tps": null
   },
   {
    "name": "Gemma 4 E4B (Non-reasoning)",
@@ -2590,7 +2650,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 58
+   "tps": null
   },
   {
    "name": "Ling 3.1 Flash 1019",
@@ -2620,7 +2680,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 40
+   "tps": null
   },
   {
    "name": "Jamba 1.5 Mini",
@@ -2650,7 +2710,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 125
+   "tps": null
   },
   {
    "name": "Granite 4.0 350M",
@@ -2680,7 +2740,7 @@
    "intelligence": 19,
    "coding": null,
    "agentic": null,
-   "tps": 200
+   "tps": null
   },
   {
    "name": "Grok 4 Fast (Reasoning)",
@@ -2720,7 +2780,7 @@
    "intelligence": 6,
    "coding": null,
    "agentic": null,
-   "tps": 98
+   "tps": null
   },
   {
    "name": "GPT-5.6 Luna (Medium)",
@@ -2730,7 +2790,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 112
+   "tps": null
   },
   {
    "name": "GPT-6.2 Astra (Xhigh)",
@@ -2740,7 +2800,7 @@
    "intelligence": 62,
    "coding": null,
    "agentic": null,
-   "tps": 38
+   "tps": null
   },
   {
    "name": "Claude Fable 5.2 (Max, Default Fallback)",
@@ -2750,7 +2810,7 @@
    "intelligence": 65,
    "coding": null,
    "agentic": null,
-   "tps": 92
+   "tps": null
   },
   {
    "name": "Grok 4.7 (Xhigh)",
@@ -2760,7 +2820,7 @@
    "intelligence": 35,
    "coding": null,
    "agentic": null,
-   "tps": 109
+   "tps": null
   },
   {
    "name": "Qwen3 1.7B (Reasoning)",
@@ -2780,7 +2840,7 @@
    "intelligence": 6,
    "coding": null,
    "agentic": null,
-   "tps": 340
+   "tps": null
   },
   {
    "name": "Kimi Linear 48B A3B Instruct",
@@ -2820,7 +2880,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 69
+   "tps": null
   },
   {
    "name": "Mistral Medium 3",
@@ -2830,7 +2890,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 47
+   "tps": null
   },
   {
    "name": "LFM2.5-1.2B-Thinking",
@@ -2860,7 +2920,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 80
+   "tps": null
   },
   {
    "name": "o1",
@@ -2890,7 +2950,7 @@
    "intelligence": 12,
    "coding": null,
    "agentic": null,
-   "tps": 253
+   "tps": null
   },
   {
    "name": "GPT-5.4 Pro (Xhigh)",
@@ -2910,7 +2970,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 60
+   "tps": null
   },
   {
    "name": "Nova Lite",
@@ -2920,7 +2980,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 173
+   "tps": null
   },
   {
    "name": "Seed-OSS-36B-Instruct",
@@ -2930,7 +2990,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 41
+   "tps": null
   },
   {
    "name": "JoyAI-VL-Preview",
@@ -2960,7 +3020,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 170
+   "tps": null
   },
   {
    "name": "GLM-4.5-Air",
@@ -2970,7 +3030,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 85
+   "tps": null
   },
   {
    "name": "Qwen3.5 2B (Reasoning)",
@@ -3050,7 +3110,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 44
+   "tps": null
   },
   {
    "name": "Grok 4.3 (Medium)",
@@ -3060,7 +3120,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 86
+   "tps": null
   },
   {
    "name": "GPT-5 (Medium)",
@@ -3070,7 +3130,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 98
+   "tps": null
   },
   {
    "name": "Grok 4",
@@ -3080,7 +3140,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 76
+   "tps": null
   },
   {
    "name": "Sonar",
@@ -3170,7 +3230,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 176
+   "tps": null
   },
   {
    "name": "Gemini 2.5 Pro Preview (Mar' 25)",
@@ -3190,7 +3250,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 317
+   "tps": null
   },
   {
    "name": "Nemotron 3 Super 120B A12B (Reasoning)",
@@ -3200,7 +3260,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 238
+   "tps": null
   },
   {
    "name": "GPT-6 Luna (Non-reasoning)",
@@ -3210,7 +3270,7 @@
    "intelligence": 9,
    "coding": null,
    "agentic": null,
-   "tps": 151
+   "tps": null
   },
   {
    "name": "MiniCPM5-2B",
@@ -3230,7 +3290,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 129
+   "tps": null
   },
   {
    "name": "Qwen3.5 4B (Reasoning)",
@@ -3260,7 +3320,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 36
+   "tps": null
   },
   {
    "name": "Qwen3.8 27B (Medium)",
@@ -3270,7 +3330,7 @@
    "intelligence": 18,
    "coding": null,
    "agentic": null,
-   "tps": 76
+   "tps": null
   },
   {
    "name": "Kimi K3.1 Pro",
@@ -3280,7 +3340,7 @@
    "intelligence": 47,
    "coding": null,
    "agentic": null,
-   "tps": 29
+   "tps": null
   },
   {
    "name": "Motif-2-12.7B-Reasoning",
@@ -3300,7 +3360,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 103
+   "tps": null
   },
   {
    "name": "Ministral 3 3B",
@@ -3310,7 +3370,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 262
+   "tps": null
   },
   {
    "name": "LFM2 8B A1B",
@@ -3340,7 +3400,7 @@
    "intelligence": 18,
    "coding": null,
    "agentic": null,
-   "tps": 383
+   "tps": null
   },
   {
    "name": "Qwen3.7 Max",
@@ -3350,7 +3410,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 189
+   "tps": null
   },
   {
    "name": "GLM-4.6 (Reasoning)",
@@ -3360,7 +3420,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 59
+   "tps": null
   },
   {
    "name": "GPT-4",
@@ -3380,7 +3440,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 360
+   "tps": null
   },
   {
    "name": "Llama 2 Chat 13B",
@@ -3400,7 +3460,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 66
+   "tps": null
   },
   {
    "name": "Hermes 4 - Llama-3.1 70B (Reasoning)",
@@ -3420,7 +3480,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 193
+   "tps": null
   },
   {
    "name": "MiniMax-M4 (Xhigh)",
@@ -3430,7 +3490,7 @@
    "intelligence": 42,
    "coding": null,
    "agentic": null,
-   "tps": 82
+   "tps": null
   },
   {
    "name": "Ling-3.0-flash-Fin",
@@ -3470,7 +3530,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 63
+   "tps": null
   },
   {
    "name": "Gemma 4 26B A4B (Reasoning)",
@@ -3480,7 +3540,7 @@
    "intelligence": 4,
    "coding": null,
    "agentic": null,
-   "tps": 112
+   "tps": null
   },
   {
    "name": "DeepSeek V4 Pro 0424 (Non-reasoning)",
@@ -3490,7 +3550,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 147
+   "tps": null
   },
   {
    "name": "NVIDIA Nemotron Nano 12B v2 VL (Reasoning)",
@@ -3510,7 +3570,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 111
+   "tps": null
   },
   {
    "name": "GPT-5.5 (Non-reasoning)",
@@ -3520,7 +3580,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 65
+   "tps": null
   },
   {
    "name": "Qwen3.5 Omni Flash",
@@ -3530,7 +3590,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 21
+   "tps": null
   },
   {
    "name": "GPT-6 Luna (Max)",
@@ -3540,7 +3600,7 @@
    "intelligence": 28,
    "coding": null,
    "agentic": null,
-   "tps": 167
+   "tps": null
   },
   {
    "name": "GLM-4.7 (Reasoning)",
@@ -3550,7 +3610,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 77
+   "tps": null
   },
   {
    "name": "Nova 2.0 Lite (Low)",
@@ -3560,7 +3620,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 156
+   "tps": null
   },
   {
    "name": "Magistral Small 1.2",
@@ -3570,7 +3630,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 108
+   "tps": null
   },
   {
    "name": "Gemma 4 26B A4B (Non-reasoning)",
@@ -3580,7 +3640,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 130
+   "tps": null
   },
   {
    "name": "Claude Opus 5 (High)",
@@ -3590,7 +3650,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 49
+   "tps": null
   },
   {
    "name": "Ministral 3 14B",
@@ -3600,7 +3660,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 66
+   "tps": null
   },
   {
    "name": "K-EXAONE (Reasoning)",
@@ -3640,7 +3700,7 @@
    "intelligence": 13,
    "coding": null,
    "agentic": null,
-   "tps": 173
+   "tps": null
   },
   {
    "name": "GPT-4.1 nano",
@@ -3650,7 +3710,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 310
+   "tps": null
   },
   {
    "name": "Llama 3.1 Nemotron Instruct 70B",
@@ -3670,7 +3730,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 142
+   "tps": null
   },
   {
    "name": "LFM2 2.6B",
@@ -3690,7 +3750,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 269
+   "tps": null
   },
   {
    "name": "Gemini 3.8 Flash (Medium)",
@@ -3700,7 +3760,7 @@
    "intelligence": 30,
    "coding": null,
    "agentic": null,
-   "tps": 127
+   "tps": null
   },
   {
    "name": "Gemma 4 E2B (Non-reasoning)",
@@ -3720,7 +3780,7 @@
    "intelligence": 62,
    "coding": null,
    "agentic": null,
-   "tps": 45
+   "tps": null
   },
   {
    "name": "DeepSeek V3 0324",
@@ -3728,6 +3788,16 @@
    "creator": "DeepSeek",
    "released": "2025-03-25",
    "intelligence": null,
+   "coding": null,
+   "agentic": null,
+   "tps": null
+  },
+  {
+   "name": "GPT-6.3 Astra (High)",
+   "slug": "gpt-6-3-astra-high",
+   "creator": "OpenAI",
+   "released": "2026-12-11",
+   "intelligence": 61,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -3770,7 +3840,7 @@
    "intelligence": 33,
    "coding": null,
    "agentic": null,
-   "tps": 115
+   "tps": null
   },
   {
    "name": "Mercury 2.5",
@@ -3780,7 +3850,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 634
+   "tps": null
   },
   {
    "name": "Claude Fable 5.2 (Xhigh, Default Fallback)",
@@ -3790,7 +3860,7 @@
    "intelligence": 62,
    "coding": null,
    "agentic": null,
-   "tps": 79
+   "tps": null
   },
   {
    "name": "GPT-4 Turbo",
@@ -3800,7 +3870,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 147
+   "tps": null
   },
   {
    "name": "Nova 2.0 Lite (Non-reasoning)",
@@ -3810,7 +3880,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 165
+   "tps": null
   },
   {
    "name": "NVIDIA Nemotron 3 Nano 30B A3B (Reasoning)",
@@ -3820,7 +3890,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 314
+   "tps": null
   },
   {
    "name": "DeepSeek V4 Flash Vision (Max)",
@@ -3830,7 +3900,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 176
+   "tps": null
   },
   {
    "name": "DeepSeek LLM 67B Chat (V1)",
@@ -3850,7 +3920,7 @@
    "intelligence": 41,
    "coding": null,
    "agentic": null,
-   "tps": 355
+   "tps": null
   },
   {
    "name": "MiniCPM5-1B (Reasoning)",
@@ -3890,7 +3960,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 217
+   "tps": null
   },
   {
    "name": "Gemini 3 Flash Preview (Non-reasoning)",
@@ -3900,7 +3970,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 203
+   "tps": null
   },
   {
    "name": "Jamba 1.7 Large",
@@ -3920,7 +3990,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 63
+   "tps": null
   },
   {
    "name": "Muse Ember (Xhigh)",
@@ -3930,7 +4000,7 @@
    "intelligence": 34,
    "coding": null,
    "agentic": null,
-   "tps": 347
+   "tps": null
   },
   {
    "name": "Mistral Saba",
@@ -3980,7 +4050,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 115
+   "tps": null
   },
   {
    "name": "Gemini 4 Neon (Xhigh)",
@@ -3990,7 +4060,7 @@
    "intelligence": 62,
    "coding": null,
    "agentic": null,
-   "tps": 140
+   "tps": null
   },
   {
    "name": "Gemini 3 Flash Preview (Reasoning)",
@@ -4000,7 +4070,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 211
+   "tps": null
   },
   {
    "name": "Claude Haiku 5.5 (Max)",
@@ -4010,7 +4080,7 @@
    "intelligence": 37,
    "coding": null,
    "agentic": null,
-   "tps": 229
+   "tps": null
   },
   {
    "name": "GPT-6 Luna (High)",
@@ -4020,7 +4090,7 @@
    "intelligence": 21,
    "coding": null,
    "agentic": null,
-   "tps": 150
+   "tps": null
   },
   {
    "name": "Nemotron 3.5 Bolt 74B-A9B",
@@ -4028,6 +4098,16 @@
    "creator": "NVIDIA",
    "released": "2026-10-15",
    "intelligence": null,
+   "coding": null,
+   "agentic": null,
+   "tps": null
+  },
+  {
+   "name": "Nex N3-Flash-Preview (max)",
+   "slug": "nex-n3-flash-preview",
+   "creator": "Nex AGI",
+   "released": "2026-12-11",
+   "intelligence": 29,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -4050,7 +4130,7 @@
    "intelligence": 16,
    "coding": null,
    "agentic": null,
-   "tps": 73
+   "tps": null
   },
   {
    "name": "Solar Open2 250B",
@@ -4070,7 +4150,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 183
+   "tps": null
   },
   {
    "name": "Qwen3 30B A3B 2507 Instruct",
@@ -4080,7 +4160,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 48
+   "tps": null
   },
   {
    "name": "GPT-5 (Low)",
@@ -4090,7 +4170,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 91
+   "tps": null
   },
   {
    "name": "Celeris-1",
@@ -4100,7 +4180,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 1505
+   "tps": null
   },
   {
    "name": "Qwen3 Max Thinking",
@@ -4140,7 +4220,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 95
+   "tps": null
   },
   {
    "name": "GLM-4.7 (Non-reasoning)",
@@ -4150,7 +4230,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 75
+   "tps": null
   },
   {
    "name": "A.X-K2",
@@ -4190,7 +4270,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 41
+   "tps": null
   },
   {
    "name": "MiMo-V2-Flash (Non-reasoning)",
@@ -4210,7 +4290,7 @@
    "intelligence": 52,
    "coding": null,
    "agentic": null,
-   "tps": 53
+   "tps": null
   },
   {
    "name": "Granite 4.1 8B",
@@ -4230,7 +4310,7 @@
    "intelligence": 23,
    "coding": null,
    "agentic": null,
-   "tps": 77
+   "tps": null
   },
   {
    "name": "Claude Instant",
@@ -4300,7 +4380,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 93
+   "tps": null
   },
   {
    "name": "GPT-5.6 Luna (Xhigh)",
@@ -4310,7 +4390,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 113
+   "tps": null
   },
   {
    "name": "Gemini 2.5 Flash Preview (Sep '25) (Non-reasoning)",
@@ -4340,7 +4420,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 55
+   "tps": null
   },
   {
    "name": "GPT-5.4 nano (Medium)",
@@ -4350,7 +4430,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 163
+   "tps": null
   },
   {
    "name": "Gemini 4 Hydrogen (Low)",
@@ -4360,7 +4440,7 @@
    "intelligence": 27,
    "coding": null,
    "agentic": null,
-   "tps": 281
+   "tps": null
   },
   {
    "name": "Apertus 8B Instruct",
@@ -4410,7 +4490,7 @@
    "intelligence": 31,
    "coding": null,
    "agentic": null,
-   "tps": 120
+   "tps": null
   },
   {
    "name": "GPT-5.6 Sol (High)",
@@ -4420,7 +4500,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 120
+   "tps": null
   },
   {
    "name": "GPT-3.5 Turbo (0613)",
@@ -4433,11 +4513,21 @@
    "tps": null
   },
   {
-   "name": "MAI Code 2.1",
+   "name": "MAI Code 2.1 (Max)",
    "slug": "mai-code-2-1",
    "creator": "Microsoft",
    "released": "2026-12-10",
    "intelligence": null,
+   "coding": null,
+   "agentic": null,
+   "tps": null
+  },
+  {
+   "name": "GPT-6.3 Astra (Medium)",
+   "slug": "gpt-6-3-astra-medium",
+   "creator": "OpenAI",
+   "released": "2026-12-11",
+   "intelligence": 57,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -4450,7 +4540,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 126
+   "tps": null
   },
   {
    "name": "Qwen3.6 27B (Reasoning)",
@@ -4460,7 +4550,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 54
+   "tps": null
   },
   {
    "name": "Nemotron 3 Nano Omni 30B A3B Reasoning",
@@ -4490,7 +4580,7 @@
    "intelligence": 57,
    "coding": null,
    "agentic": null,
-   "tps": 35
+   "tps": null
   },
   {
    "name": "Kimi K2.7 Code",
@@ -4500,7 +4590,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 103
+   "tps": null
   },
   {
    "name": "MiniCPM5-15B-A2.5B",
@@ -4510,7 +4600,7 @@
    "intelligence": 11,
    "coding": null,
    "agentic": null,
-   "tps": 157
+   "tps": null
   },
   {
    "name": "Gemini 1.0 Pro",
@@ -4530,7 +4620,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 42
+   "tps": null
   },
   {
    "name": "Solar Pro 2 (Preview) (Reasoning)",
@@ -4550,7 +4640,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 274
+   "tps": null
   },
   {
    "name": "DeepSeek-Coder-V2",
@@ -4600,7 +4690,7 @@
    "intelligence": 60,
    "coding": null,
    "agentic": null,
-   "tps": 104
+   "tps": null
   },
   {
    "name": "Grok 4.3 (Non-reasoning)",
@@ -4610,7 +4700,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 89
+   "tps": null
   },
   {
    "name": "Claude 4.5 Sonnet (Reasoning)",
@@ -4620,7 +4710,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 62
+   "tps": null
   },
   {
    "name": "Claude 4.5 Sonnet (Non-reasoning)",
@@ -4630,7 +4720,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 60
+   "tps": null
   },
   {
    "name": "Granite 4.1 3B",
@@ -4660,7 +4750,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 196
+   "tps": null
   },
   {
    "name": "Jamba 1.6 Large",
@@ -4680,7 +4770,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 69
+   "tps": null
   },
   {
    "name": "GPT-6 Sol (Daybreak Blue, max)",
@@ -4710,7 +4800,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 68
+   "tps": null
   },
   {
    "name": "Grok 4.3 (High)",
@@ -4720,7 +4810,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 92
+   "tps": null
   },
   {
    "name": "Olmo 3.1 32B Instruct",
@@ -4750,7 +4840,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 98
+   "tps": null
   },
   {
    "name": "Claude Sonnet 5.5 (Xhigh, Default Fallback)",
@@ -4760,7 +4850,7 @@
    "intelligence": 50,
    "coding": null,
    "agentic": null,
-   "tps": 101
+   "tps": null
   },
   {
    "name": "Llama 3.3 Instruct 70B",
@@ -4770,7 +4860,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 93
+   "tps": null
   },
   {
    "name": "Nemotron Cascade 2 30B A3B",
@@ -4800,7 +4890,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 53
+   "tps": null
   },
   {
    "name": "Muse Spark 1.3 (Max)",
@@ -4810,7 +4900,7 @@
    "intelligence": 37,
    "coding": null,
    "agentic": null,
-   "tps": 174
+   "tps": null
   },
   {
    "name": "Claude Sonnet 5 (Xhigh)",
@@ -4820,7 +4910,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 70
+   "tps": null
   },
   {
    "name": "Qwen3.8-Flash-Next",
@@ -4830,7 +4920,7 @@
    "intelligence": 28,
    "coding": null,
    "agentic": null,
-   "tps": 89
+   "tps": null
   },
   {
    "name": "Claude Fable 5.1 (Xhigh, Default Fallback)",
@@ -4840,7 +4930,7 @@
    "intelligence": 50,
    "coding": null,
    "agentic": null,
-   "tps": 59
+   "tps": null
   },
   {
    "name": "Gemini 4 Neon (High)",
@@ -4850,7 +4940,7 @@
    "intelligence": 60,
    "coding": null,
    "agentic": null,
-   "tps": 132
+   "tps": null
   },
   {
    "name": "GPT-5.6 Terra (Non-reasoning)",
@@ -4860,7 +4950,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 87
+   "tps": null
   },
   {
    "name": "MiniMax M1 80k",
@@ -4900,7 +4990,7 @@
    "intelligence": 47,
    "coding": null,
    "agentic": null,
-   "tps": 56
+   "tps": null
   },
   {
    "name": "Qwen3 8B (Reasoning)",
@@ -4930,7 +5020,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 91
+   "tps": null
   },
   {
    "name": "K2 Horizon 0.9B",
@@ -4970,7 +5060,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 72
+   "tps": null
   },
   {
    "name": "Phi-4 Mini Instruct",
@@ -4980,7 +5070,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 40
+   "tps": null
   },
   {
    "name": "Grok Beta",
@@ -5010,7 +5100,7 @@
    "intelligence": 57,
    "coding": null,
    "agentic": null,
-   "tps": 70
+   "tps": null
   },
   {
    "name": "Nova 2.0 Pro Preview (Non-reasoning)",
@@ -5020,7 +5110,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 114
+   "tps": null
   },
   {
    "name": "Ring-1T",
@@ -5050,7 +5140,7 @@
    "intelligence": 46,
    "coding": null,
    "agentic": null,
-   "tps": 44
+   "tps": null
   },
   {
    "name": "Motif 3 (Beta)",
@@ -5080,7 +5170,7 @@
    "intelligence": 43,
    "coding": null,
    "agentic": null,
-   "tps": 45
+   "tps": null
   },
   {
    "name": "Gemini 3 Deep Think",
@@ -5110,7 +5200,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 68
+   "tps": null
   },
   {
    "name": "Ling 3.1 Flash",
@@ -5120,7 +5210,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 45
+   "tps": null
   },
   {
    "name": "Claude 4.5 Haiku (Reasoning)",
@@ -5130,7 +5220,7 @@
    "intelligence": 7,
    "coding": null,
    "agentic": null,
-   "tps": 85
+   "tps": null
   },
   {
    "name": "Granite 4.0 H 350M",
@@ -5160,7 +5250,7 @@
    "intelligence": 24,
    "coding": null,
    "agentic": null,
-   "tps": 174
+   "tps": null
   },
   {
    "name": "Apriel-v1.6-15B-Thinker",
@@ -5190,7 +5280,7 @@
    "intelligence": 41,
    "coding": null,
    "agentic": null,
-   "tps": 57
+   "tps": null
   },
   {
    "name": "Gemma 3n E4B Instruct",
@@ -5220,7 +5310,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 47
+   "tps": null
   },
   {
    "name": "Qwen3.7 Plus",
@@ -5230,7 +5320,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 58
+   "tps": null
   },
   {
    "name": "GPT-5.4 (Xhigh)",
@@ -5240,7 +5330,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 84
+   "tps": null
   },
   {
    "name": "Gemma 3n E2B Instruct",
@@ -5280,7 +5370,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 113
+   "tps": null
   },
   {
    "name": "Llama 3 Instruct 70B",
@@ -5300,7 +5390,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 207
+   "tps": null
   },
   {
    "name": "Devstral Medium",
@@ -5380,7 +5470,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 138
+   "tps": null
   },
   {
    "name": "Granite 4.2 8B",
@@ -5390,7 +5480,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 41
+   "tps": null
   },
   {
    "name": "GPT-5.4 mini (Non-reasoning)",
@@ -5400,7 +5490,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 170
+   "tps": null
   },
   {
    "name": "ERNIE 4.5 300B A47B",
@@ -5430,7 +5520,7 @@
    "intelligence": 25,
    "coding": null,
    "agentic": null,
-   "tps": 161
+   "tps": null
   },
   {
    "name": "Molmo 7B-D",
@@ -5450,7 +5540,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 32
+   "tps": null
   },
   {
    "name": "Qwen3.8 27B (Xhigh)",
@@ -5460,7 +5550,7 @@
    "intelligence": 20,
    "coding": null,
    "agentic": null,
-   "tps": 68
+   "tps": null
   },
   {
    "name": "Motif 3",
@@ -5500,7 +5590,7 @@
    "intelligence": 51,
    "coding": null,
    "agentic": null,
-   "tps": 84
+   "tps": null
   },
   {
    "name": "Qwen3.8 Max (0902)",
@@ -5510,7 +5600,7 @@
    "intelligence": 34,
    "coding": null,
    "agentic": null,
-   "tps": 43
+   "tps": null
   },
   {
    "name": "GPT-5.5 (High)",
@@ -5520,7 +5610,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 69
+   "tps": null
   },
   {
    "name": "Claude Sonnet 5.5 (Max, Default Fallback)",
@@ -5530,7 +5620,7 @@
    "intelligence": 55,
    "coding": null,
    "agentic": null,
-   "tps": 130
+   "tps": null
   },
   {
    "name": "Llama 3.1 Nemotron Nano 4B v1.1 (Reasoning)",
@@ -5560,7 +5650,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 66
+   "tps": null
   },
   {
    "name": "GPT-6.1 Sol (Max)",
@@ -5570,7 +5660,7 @@
    "intelligence": 55,
    "coding": null,
    "agentic": null,
-   "tps": 52
+   "tps": null
   },
   {
    "name": "JT-4.1 Flash 236B A21B",
@@ -5650,7 +5740,7 @@
    "intelligence": 54,
    "coding": null,
    "agentic": null,
-   "tps": 99
+   "tps": null
   },
   {
    "name": "MiniMax-M4 (High)",
@@ -5660,7 +5750,7 @@
    "intelligence": 40,
    "coding": null,
    "agentic": null,
-   "tps": 81
+   "tps": null
   },
   {
    "name": "GPT-4o (ChatGPT)",
@@ -5700,7 +5790,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 32
+   "tps": null
   },
   {
    "name": "o1-mini",
@@ -5730,7 +5820,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 87
+   "tps": null
   },
   {
    "name": "Trinity Large Thinking",
@@ -5770,7 +5860,7 @@
    "intelligence": 44,
    "coding": null,
    "agentic": null,
-   "tps": 51
+   "tps": null
   },
   {
    "name": "Qwen3 Omni 30B A3B (Reasoning)",
@@ -5780,7 +5870,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 102
+   "tps": null
   },
   {
    "name": "Qwen2.5 Max",
@@ -5800,7 +5890,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 66
+   "tps": null
   },
   {
    "name": "Kimi K2.5 (Non-reasoning)",
@@ -5810,7 +5900,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 193
+   "tps": null
   },
   {
    "name": "GPT-5.4 mini (Xhigh)",
@@ -5820,7 +5910,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 228
+   "tps": null
   },
   {
    "name": "Inkling (High)",
@@ -5830,7 +5920,7 @@
    "intelligence": 11,
    "coding": null,
    "agentic": null,
-   "tps": 124
+   "tps": null
   },
   {
    "name": "K2 Horizon 375B A23B",
@@ -5840,7 +5930,7 @@
    "intelligence": 18,
    "coding": null,
    "agentic": null,
-   "tps": 882
+   "tps": null
   },
   {
    "name": "Claude Sonnet 5.5 (Low, Default Fallback)",
@@ -5850,7 +5940,7 @@
    "intelligence": 26,
    "coding": null,
    "agentic": null,
-   "tps": 100
+   "tps": null
   },
   {
    "name": "Gemini 3.1 Pro Preview",
@@ -5860,7 +5950,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 152
+   "tps": null
   },
   {
    "name": "Qwen3 235B A22B (Reasoning)",
@@ -5880,7 +5970,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 104
+   "tps": null
   },
   {
    "name": "DeepSeek-V2.5 (Dec '24)",
@@ -5910,7 +6000,7 @@
    "intelligence": 32,
    "coding": null,
    "agentic": null,
-   "tps": 105
+   "tps": null
   },
   {
    "name": "Gemma 3n E4B Instruct Preview (May '25)",
@@ -5930,7 +6020,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 122
+   "tps": null
   },
   {
    "name": "MiMo-V2-Flash (Reasoning)",
@@ -5950,7 +6040,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 76
+   "tps": null
   },
   {
    "name": "Qwen3 32B (Non-reasoning)",
@@ -5960,7 +6050,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 87
+   "tps": null
   },
   {
    "name": "GPT-6 Luna (Low)",
@@ -5970,7 +6060,7 @@
    "intelligence": 10,
    "coding": null,
    "agentic": null,
-   "tps": 152
+   "tps": null
   },
   {
    "name": "Grok 4.6 (Low)",
@@ -5980,7 +6070,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 84
+   "tps": null
   },
   {
    "name": "GPT-4o (Nov '24)",
@@ -5990,7 +6080,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 188
+   "tps": null
   },
   {
    "name": "G9v3-39A5B",
@@ -6010,7 +6100,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 162
+   "tps": null
   },
   {
    "name": "Claude 4.5 Haiku (Non-reasoning)",
@@ -6020,7 +6110,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 80
+   "tps": null
   },
   {
    "name": "GPT-5 mini (Medium)",
@@ -6030,7 +6120,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 93
+   "tps": null
   },
   {
    "name": "GPT-5 (Minimal)",
@@ -6040,7 +6130,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 80
+   "tps": null
   },
   {
    "name": "DeepSeek V4.1 Flash 1017 (High)",
@@ -6050,7 +6140,7 @@
    "intelligence": 29,
    "coding": null,
    "agentic": null,
-   "tps": 218
+   "tps": null
   },
   {
    "name": "DiffusionGemma 26B A4B",
@@ -6070,7 +6160,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 166
+   "tps": null
   },
   {
    "name": "Qwen Chat 14B",
@@ -6090,7 +6180,7 @@
    "intelligence": 38,
    "coding": null,
    "agentic": null,
-   "tps": 67
+   "tps": null
   },
   {
    "name": "Llama 3.3 Nemotron Super 49B v1 (Non-reasoning)",
@@ -6110,7 +6200,7 @@
    "intelligence": 44,
    "coding": null,
    "agentic": null,
-   "tps": 131
+   "tps": null
   },
   {
    "name": "Solar Mini 4.5",
@@ -6120,7 +6210,7 @@
    "intelligence": 24,
    "coding": null,
    "agentic": null,
-   "tps": 274
+   "tps": null
   },
   {
    "name": "Gemini 2.0 Pro Experimental (Feb '25)",
@@ -6140,7 +6230,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 135
+   "tps": null
   },
   {
    "name": "DeepSeek Coder V2 Lite Instruct",
@@ -6180,7 +6270,7 @@
    "intelligence": 6,
    "coding": null,
    "agentic": null,
-   "tps": 364
+   "tps": null
   },
   {
    "name": "GPT-5.5 (Low)",
@@ -6190,7 +6280,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 60
+   "tps": null
   },
   {
    "name": "Step 3.5 Flash",
@@ -6200,7 +6290,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 126
+   "tps": null
   },
   {
    "name": "GLM-4.7-Flash (Non-reasoning)",
@@ -6210,7 +6300,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 64
+   "tps": null
   },
   {
    "name": "Olmo 3 32B Think",
@@ -6240,7 +6330,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 86
+   "tps": null
   },
   {
    "name": "GPT-6.1 Terra (Low)",
@@ -6250,7 +6340,7 @@
    "intelligence": 29,
    "coding": null,
    "agentic": null,
-   "tps": 68
+   "tps": null
   },
   {
    "name": "gpt-oss-120b (Low)",
@@ -6260,7 +6350,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 264
+   "tps": null
   },
   {
    "name": "o3-pro",
@@ -6300,7 +6390,7 @@
    "intelligence": 23,
    "coding": null,
    "agentic": null,
-   "tps": 89
+   "tps": null
   },
   {
    "name": "Devstral Small (May '25)",
@@ -6320,7 +6410,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 91
+   "tps": null
   },
   {
    "name": "GPT-6.2 Astra (Low)",
@@ -6330,7 +6420,7 @@
    "intelligence": 46,
    "coding": null,
    "agentic": null,
-   "tps": 34
+   "tps": null
   },
   {
    "name": "Claude 4.1 Opus (Reasoning)",
@@ -6350,7 +6440,7 @@
    "intelligence": 4,
    "coding": null,
    "agentic": null,
-   "tps": 36
+   "tps": null
   },
   {
    "name": "Claude Fable 5 (Max, Opus 4.8 Fallback)",
@@ -6360,7 +6450,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 65
+   "tps": null
   },
   {
    "name": "GLM-5.3 (Max)",
@@ -6370,7 +6460,7 @@
    "intelligence": 32,
    "coding": null,
    "agentic": null,
-   "tps": 93
+   "tps": null
   },
   {
    "name": "GPT-6.2 Sol (High)",
@@ -6380,7 +6470,7 @@
    "intelligence": 55,
    "coding": null,
    "agentic": null,
-   "tps": 55
+   "tps": null
   },
   {
    "name": "Qwen3 VL 30B A3B (Reasoning)",
@@ -6430,7 +6520,7 @@
    "intelligence": 54,
    "coding": null,
    "agentic": null,
-   "tps": 75
+   "tps": null
   },
   {
    "name": "Claude 4 Sonnet (Non-reasoning)",
@@ -6450,7 +6540,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 69
+   "tps": null
   },
   {
    "name": "GPT-5.1 (Non-reasoning)",
@@ -6460,7 +6550,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 85
+   "tps": null
   },
   {
    "name": "Gemini 3 Pro Preview (High)",
@@ -6500,7 +6590,7 @@
    "intelligence": 38,
    "coding": null,
    "agentic": null,
-   "tps": 433
+   "tps": null
   },
   {
    "name": "Tencent Hy4",
@@ -6510,7 +6600,7 @@
    "intelligence": 35,
    "coding": null,
    "agentic": null,
-   "tps": 107
+   "tps": null
   },
   {
    "name": "GLM-4.6V (Reasoning)",
@@ -6533,6 +6623,16 @@
    "tps": null
   },
   {
+   "name": "Qwen4 35B A3B (Non-reasoning)",
+   "slug": "qwen4-35b-a3b-non-reasoning",
+   "creator": "Alibaba",
+   "released": "2026-12-04",
+   "intelligence": 14,
+   "coding": null,
+   "agentic": null,
+   "tps": null
+  },
+  {
    "name": "Gemini 4 Argon (High)",
    "slug": "gemini-4-argon",
    "creator": "Google",
@@ -6540,7 +6640,7 @@
    "intelligence": 51,
    "coding": null,
    "agentic": null,
-   "tps": 74
+   "tps": null
   },
   {
    "name": "Qwen3 VL 32B (Reasoning)",
@@ -6560,7 +6660,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 40
+   "tps": null
   },
   {
    "name": "GPT-6 Sol (Non-reasoning)",
@@ -6570,7 +6670,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 114
+   "tps": null
   },
   {
    "name": "MiniMax-M3.1-Flash",
@@ -6580,7 +6680,7 @@
    "intelligence": 29,
    "coding": null,
    "agentic": null,
-   "tps": 96
+   "tps": null
   },
   {
    "name": "Granite 4.1 30B",
@@ -6600,7 +6700,7 @@
    "intelligence": 24,
    "coding": null,
    "agentic": null,
-   "tps": 186
+   "tps": null
   },
   {
    "name": "DeepSeek V4 Pro 0813 (Non-reasoning)",
@@ -6610,7 +6710,7 @@
    "intelligence": 13,
    "coding": null,
    "agentic": null,
-   "tps": 81
+   "tps": null
   },
   {
    "name": "GPT-5.4 nano (Xhigh)",
@@ -6620,7 +6720,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 168
+   "tps": null
   },
   {
    "name": "Muse Spark 1.3 (Xhigh)",
@@ -6630,7 +6730,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 248
+   "tps": null
   },
   {
    "name": "Claude Sonnet 5 (Non-reasoning, High)",
@@ -6640,7 +6740,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 63
+   "tps": null
   },
   {
    "name": "Qwen3 VL 235B A22B Instruct",
@@ -6650,7 +6750,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 42
+   "tps": null
   },
   {
    "name": "Muse Spark 1.1 (Xhigh)",
@@ -6660,7 +6760,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 342
+   "tps": null
   },
   {
    "name": "DeepSeek V3.2 (Reasoning)",
@@ -6680,7 +6780,7 @@
    "intelligence": 31,
    "coding": null,
    "agentic": null,
-   "tps": 91
+   "tps": null
   },
   {
    "name": "Exaone 4.0 1.2B (Reasoning)",
@@ -6710,7 +6810,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 151
+   "tps": null
   },
   {
    "name": "Claude 3.7 Sonnet (Non-reasoning)",
@@ -6730,7 +6830,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 121
+   "tps": null
   },
   {
    "name": "Solar Mini",
@@ -6750,7 +6850,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 116
+   "tps": null
   },
   {
    "name": "GPT-6 Sol (Xhigh)",
@@ -6760,7 +6860,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 119
+   "tps": null
   },
   {
    "name": "Inkling 2 Mini",
@@ -6770,7 +6870,7 @@
    "intelligence": 20,
    "coding": null,
    "agentic": null,
-   "tps": 114
+   "tps": null
   },
   {
    "name": "Qwen3 Coder 30B A3B Instruct",
@@ -6780,7 +6880,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 214
+   "tps": null
   },
   {
    "name": "Gemini 4 Hydrogen (Xhigh)",
@@ -6790,7 +6890,7 @@
    "intelligence": 54,
    "coding": null,
    "agentic": null,
-   "tps": 239
+   "tps": null
   },
   {
    "name": "Gemini 4 Hydrogen (High)",
@@ -6800,7 +6900,7 @@
    "intelligence": 51,
    "coding": null,
    "agentic": null,
-   "tps": 241
+   "tps": null
   },
   {
    "name": "K2-V2 (Low)",
@@ -6830,7 +6930,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 153
+   "tps": null
   },
   {
    "name": "DeepSeek V4.1 Flash (Max)",
@@ -6840,7 +6940,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 230
+   "tps": null
   },
   {
    "name": "Muse Ember (Max)",
@@ -6850,7 +6950,7 @@
    "intelligence": 36,
    "coding": null,
    "agentic": null,
-   "tps": 362
+   "tps": null
   },
   {
    "name": "GPT-5.6 Luna (Non-reasoning)",
@@ -6860,7 +6960,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 108
+   "tps": null
   },
   {
    "name": "Mistral Medium 3.5",
@@ -6870,7 +6970,7 @@
    "intelligence": 5,
    "coding": null,
    "agentic": null,
-   "tps": 170
+   "tps": null
   },
   {
    "name": "K2-V2 (Medium)",
@@ -6900,7 +7000,7 @@
    "intelligence": 25,
    "coding": null,
    "agentic": null,
-   "tps": 114
+   "tps": null
   },
   {
    "name": "Gemini 3.7 Flash (Low)",
@@ -6960,7 +7060,7 @@
    "intelligence": 58,
    "coding": null,
    "agentic": null,
-   "tps": 81
+   "tps": null
   },
   {
    "name": "Claude Sonnet 4.6 (Max)",
@@ -6970,7 +7070,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 45
+   "tps": null
   },
   {
    "name": "DeepSeek R1 Distill Qwen 32B",
@@ -7020,7 +7120,7 @@
    "intelligence": 55,
    "coding": null,
    "agentic": null,
-   "tps": 46
+   "tps": null
   },
   {
    "name": "GPT-5 nano (High)",
@@ -7030,7 +7130,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 286
+   "tps": null
   },
   {
    "name": "LFM2.5-2.6B",
@@ -7070,7 +7170,7 @@
    "intelligence": 14,
    "coding": null,
    "agentic": null,
-   "tps": 418
+   "tps": null
   },
   {
    "name": "GPT-4o Realtime (Dec '24)",
@@ -7090,7 +7190,7 @@
    "intelligence": 31,
    "coding": null,
    "agentic": null,
-   "tps": 116
+   "tps": null
   },
   {
    "name": "GPT-5.5 Pro (Xhigh)",
@@ -7110,7 +7210,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 103
+   "tps": null
   },
   {
    "name": "GPT-5.5 Instant (May 2026)",
@@ -7160,7 +7260,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 73
+   "tps": null
   },
   {
    "name": "GPT-6.1 Sol (Low)",
@@ -7170,7 +7270,7 @@
    "intelligence": 35,
    "coding": null,
    "agentic": null,
-   "tps": 46
+   "tps": null
   },
   {
    "name": "GLM-5.2 (Non-reasoning)",
@@ -7180,7 +7280,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 184
+   "tps": null
   },
   {
    "name": "o1-pro",
@@ -7200,7 +7300,7 @@
    "intelligence": 45,
    "coding": null,
    "agentic": null,
-   "tps": 66
+   "tps": null
   },
   {
    "name": "Jamba 1.6 Mini",
@@ -7220,7 +7320,7 @@
    "intelligence": 21,
    "coding": null,
    "agentic": null,
-   "tps": 74
+   "tps": null
   },
   {
    "name": "GPT-6 Astra (Medium)",
@@ -7230,7 +7330,7 @@
    "intelligence": 52,
    "coding": null,
    "agentic": null,
-   "tps": 45
+   "tps": null
   },
   {
    "name": "GPT-4o (May '24)",
@@ -7240,7 +7340,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 122
+   "tps": null
   },
   {
    "name": "Muse Wonder Full (Max)",
@@ -7260,7 +7360,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 49
+   "tps": null
   },
   {
    "name": "GPT-6.1 Terra (High)",
@@ -7270,7 +7370,7 @@
    "intelligence": 43,
    "coding": null,
    "agentic": null,
-   "tps": 70
+   "tps": null
   },
   {
    "name": "Mistral Large 4 (High)",
@@ -7280,7 +7380,7 @@
    "intelligence": 26,
    "coding": null,
    "agentic": null,
-   "tps": 96
+   "tps": null
   },
   {
    "name": "Cogito v2.1 (Reasoning)",
@@ -7300,7 +7400,7 @@
    "intelligence": 48,
    "coding": null,
    "agentic": null,
-   "tps": 75
+   "tps": null
   },
   {
    "name": "GPT-5 (ChatGPT)",
@@ -7343,6 +7443,16 @@
    "tps": null
   },
   {
+   "name": "Beam 2.0 (Pre-RL Checkpoint)",
+   "slug": "reflection-beam-2-0-pre-rl-checkpoint",
+   "creator": "Reflection",
+   "released": "2026-12-11",
+   "intelligence": 31,
+   "coding": null,
+   "agentic": null,
+   "tps": null
+  },
+  {
    "name": "Muse Spark",
    "slug": "muse-spark",
    "creator": "Meta",
@@ -7380,7 +7490,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 58
+   "tps": null
   },
   {
    "name": "Phi-4",
@@ -7390,7 +7500,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 42
+   "tps": null
   },
   {
    "name": "Qwen3.5 35B A3B (Non-reasoning)",
@@ -7400,7 +7510,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 169
+   "tps": null
   },
   {
    "name": "Claude Sonnet 5 (Medium)",
@@ -7410,7 +7520,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 61
+   "tps": null
   },
   {
    "name": "gpt-oss-120b (High)",
@@ -7420,7 +7530,7 @@
    "intelligence": 4,
    "coding": null,
    "agentic": null,
-   "tps": 243
+   "tps": null
   },
   {
    "name": "Gemini 4 Hydrogen (Medium)",
@@ -7430,7 +7540,7 @@
    "intelligence": 41,
    "coding": null,
    "agentic": null,
-   "tps": 243
+   "tps": null
   },
   {
    "name": "MiniMax-M4 (Low)",
@@ -7440,7 +7550,7 @@
    "intelligence": 40,
    "coding": null,
    "agentic": null,
-   "tps": 82
+   "tps": null
   },
   {
    "name": "DeepSeek V4.1 Flash 1017 (Max)",
@@ -7450,7 +7560,7 @@
    "intelligence": 32,
    "coding": null,
    "agentic": null,
-   "tps": 202
+   "tps": null
   },
   {
    "name": "GLM-5 (Non-reasoning)",
@@ -7460,7 +7570,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 61
+   "tps": null
   },
   {
    "name": "NVIDIA Nemotron Nano 9B V2 (Reasoning)",
@@ -7470,7 +7580,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 166
+   "tps": null
   },
   {
    "name": "Ling-3.2-air",
@@ -7490,7 +7600,7 @@
    "intelligence": 36,
    "coding": null,
    "agentic": null,
-   "tps": 104
+   "tps": null
   },
   {
    "name": "Claude Sonnet 4.6 (Non-reasoning, Low)",
@@ -7500,7 +7610,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 42
+   "tps": null
   },
   {
    "name": "Claude 4.1 Opus (Non-reasoning)",
@@ -7520,7 +7630,7 @@
    "intelligence": 52,
    "coding": null,
    "agentic": null,
-   "tps": 79
+   "tps": null
   },
   {
    "name": "Qwen3 30B A3B (Non-reasoning)",
@@ -7530,7 +7640,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 147
+   "tps": null
   },
   {
    "name": "Qwen3.6 Plus",
@@ -7540,7 +7650,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 56
+   "tps": null
   },
   {
    "name": "Agnes 2.5 Pro Beta",
@@ -7560,7 +7670,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 116
+   "tps": null
   },
   {
    "name": "Gemini 2.5 Flash-Lite (Reasoning)",
@@ -7570,7 +7680,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 333
+   "tps": null
   },
   {
    "name": "Inkling Small (High)",
@@ -7580,7 +7690,7 @@
    "intelligence": 10,
    "coding": null,
    "agentic": null,
-   "tps": 168
+   "tps": null
   },
   {
    "name": "Qwen3 VL 4B Instruct",
@@ -7610,7 +7720,7 @@
    "intelligence": 22,
    "coding": null,
    "agentic": null,
-   "tps": 121
+   "tps": null
   },
   {
    "name": "Llama 3.1 Tulu3 405B",
@@ -7630,7 +7740,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 129
+   "tps": null
   },
   {
    "name": "Jamba Reasoning 3B",
@@ -7650,7 +7760,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 69
+   "tps": null
   },
   {
    "name": "Kimi K3 (Max)",
@@ -7660,7 +7770,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 57
+   "tps": null
   },
   {
    "name": "OLMo 2 7B",
@@ -7710,7 +7820,7 @@
    "intelligence": 42,
    "coding": null,
    "agentic": null,
-   "tps": 104
+   "tps": null
   },
   {
    "name": "DeepSeek V3.1 (Non-reasoning)",
@@ -7720,7 +7830,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 104
+   "tps": null
   },
   {
    "name": "LFM2 24B A2B",
@@ -7740,7 +7850,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 162
+   "tps": null
   },
   {
    "name": "KAT Coder Pro V2",
@@ -7760,7 +7870,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 69
+   "tps": null
   },
   {
    "name": "GPT-5.1 Codex mini (High)",
@@ -7770,7 +7880,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 176
+   "tps": null
   },
   {
    "name": "Claude Fable 5.2 (High, Default Fallback)",
@@ -7780,7 +7890,7 @@
    "intelligence": 62,
    "coding": null,
    "agentic": null,
-   "tps": 75
+   "tps": null
   },
   {
    "name": "Gemini 2.0 Flash (experimental)",
@@ -7810,7 +7920,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 90
+   "tps": null
   },
   {
    "name": "DeepSeek V4 Flash 0731 (Max)",
@@ -7820,7 +7930,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 159
+   "tps": null
   },
   {
    "name": "GPT-6.2 Astra (High)",
@@ -7830,7 +7940,7 @@
    "intelligence": 60,
    "coding": null,
    "agentic": null,
-   "tps": 35
+   "tps": null
   },
   {
    "name": "Gemma 4 12B (Reasoning)",
@@ -7850,7 +7960,7 @@
    "intelligence": 43,
    "coding": null,
    "agentic": null,
-   "tps": 87
+   "tps": null
   },
   {
    "name": "Muse Wonder (Max)",
@@ -7860,7 +7970,7 @@
    "intelligence": 44,
    "coding": null,
    "agentic": null,
-   "tps": 111
+   "tps": null
   },
   {
    "name": "Claude Opus 5 (Medium)",
@@ -7870,7 +7980,7 @@
    "intelligence": null,
    "coding": null,
    "agentic": null,
-   "tps": 50
+   "tps": null
   },
   {
    "name": "Grok 3 mini Reasoning (High)",
