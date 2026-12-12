@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-11T23:40:33.241Z",
+ "fetched": "2026-12-12T22:21:53.158Z",
  "source": "Artificial Analysis",
  "models": [
   {
@@ -1948,6 +1948,16 @@
    "creator": "Liquid AI",
    "released": "2026-01-05",
    "intelligence": null,
+   "coding": null,
+   "agentic": null,
+   "tps": null
+  },
+  {
+   "name": "Nex N3-Flash-Preview (max)",
+   "slug": "nex-n3-flash-preview",
+   "creator": "MOSS AI",
+   "released": "2026-12-11",
+   "intelligence": 30,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -4098,16 +4108,6 @@
    "creator": "NVIDIA",
    "released": "2026-10-15",
    "intelligence": null,
-   "coding": null,
-   "agentic": null,
-   "tps": null
-  },
-  {
-   "name": "Nex N3-Flash-Preview (max)",
-   "slug": "nex-n3-flash-preview",
-   "creator": "Nex AGI",
-   "released": "2026-12-11",
-   "intelligence": 29,
    "coding": null,
    "agentic": null,
    "tps": null
