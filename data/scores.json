@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-12T22:21:53.158Z",
+ "fetched": "2026-12-13T21:50:07.683Z",
  "source": "Artificial Analysis",
  "models": [
   {
@@ -1895,7 +1895,7 @@
   {
    "name": "Nex-N2-Pro (Based on Qwen3.5-397B-A17B)",
    "slug": "nex-n2-pro",
-   "creator": "Nex AGI",
+   "creator": "Shanghai Innovation Institute",
    "released": "2026-06-02",
    "intelligence": null,
    "coding": null,
@@ -1955,7 +1955,7 @@
   {
    "name": "Nex N3-Flash-Preview (max)",
    "slug": "nex-n3-flash-preview",
-   "creator": "MOSS AI",
+   "creator": "Shanghai Innovation Institute",
    "released": "2026-12-11",
    "intelligence": 30,
    "coding": null,
