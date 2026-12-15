@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-13T21:50:07.687Z",
+ "fetched": "2026-12-15T01:59:40.006Z",
  "source": "Epoch AI (CC BY 4.0)",
  "eci": [
   {
@@ -1618,6 +1618,10 @@
   }
  ],
  "gpqa": [
+  {
+   "name": "gpt-6.3-astra_max",
+   "v": 96.52777777777779
+  },
   {
    "name": "gemma-4-31B-it-self-hosted",
    "v": 86.5530303030303
