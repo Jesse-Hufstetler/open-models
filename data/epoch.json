@@ -1,250 +1,262 @@
 {
- "fetched": "2026-12-15T01:59:40.006Z",
+ "fetched": "2026-12-16T02:26:04.075Z",
  "source": "Epoch AI (CC BY 4.0)",
  "eci": [
   {
+   "name": "GPT-6.3 Astra",
+   "v": 174.91,
+   "org": "OpenAI",
+   "open": false
+  },
+  {
    "name": "Claude Fable 5.2",
-   "v": 172.35,
+   "v": 172.26,
    "org": "Anthropic",
    "open": false
   },
   {
    "name": "GPT-6.2 Astra",
-   "v": 170.77,
+   "v": 170.58,
    "org": "OpenAI",
    "open": false
   },
   {
    "name": "Gemini 4 Neon",
-   "v": 170.75,
+   "v": 170.44,
    "org": "Google DeepMind",
    "open": false
   },
   {
    "name": "GPT-6 Astra",
-   "v": 168.5,
+   "v": 168.35,
    "org": "OpenAI",
    "open": false
   },
   {
    "name": "Gemini 4 Carbon",
-   "v": 168.45,
+   "v": 168.29,
    "org": "Google DeepMind",
    "open": false
   },
   {
    "name": "GPT-6.1 Sol",
-   "v": 167.96,
+   "v": 167.89,
    "org": "OpenAI",
    "open": false
   },
   {
    "name": "Claude Opus 5.5",
-   "v": 167.89,
+   "v": 167.79,
    "org": "Anthropic",
    "open": false
   },
   {
    "name": "GPT-6.2 Sol",
-   "v": 167.58,
+   "v": 167.49,
    "org": "OpenAI",
    "open": false
   },
   {
    "name": "GPT-6.1 Terra",
-   "v": 166.79,
+   "v": 166.65,
    "org": "OpenAI",
    "open": false
   },
   {
    "name": "Claude Fable 5.1",
-   "v": 166.37,
+   "v": 166.3,
    "org": "Anthropic",
    "open": false
   },
   {
    "name": "Gemini 4 Hydrogen",
-   "v": 166.06,
-   "org": "Google DeepMind",
-   "open": false
-  },
-  {
-   "name": "Gemini 4 Argon",
-   "v": 165.89,
+   "v": 165.92,
    "org": "Google DeepMind",
    "open": false
   },
   {
    "name": "Claude Sonnet 5.5",
-   "v": 165.86,
+   "v": 165.82,
    "org": "Anthropic",
    "open": false
   },
   {
+   "name": "Gemini 4 Argon",
+   "v": 165.78,
+   "org": "Google DeepMind",
+   "open": false
+  },
+  {
    "name": "Claude Opus 5",
-   "v": 164.16,
+   "v": 164.1,
    "org": "Anthropic",
    "open": false
   },
   {
    "name": "Claude Fable 5",
-   "v": 163.76,
+   "v": 163.7,
    "org": "Anthropic",
    "open": false
   },
   {
    "name": "GPT-6 Sol",
-   "v": 163.54,
+   "v": 163.44,
    "org": "OpenAI",
    "open": false
   },
   {
    "name": "GPT-5.6 Sol",
-   "v": 162.72,
+   "v": 162.76,
    "org": "OpenAI",
    "open": false
   },
   {
    "name": "GPT-5.5 Pro",
-   "v": 162.65,
+   "v": 162.56,
    "org": "OpenAI",
    "open": false
   },
   {
    "name": "Muse Wonder",
-   "v": 161.59,
+   "v": 161.51,
    "org": "Meta AI",
    "open": false
   },
   {
    "name": "Kimi K3.1 Pro",
-   "v": 160.93,
+   "v": 160.82,
    "org": "Moonshot",
    "open": true
   },
   {
    "name": "GPT-5.6 Terra",
-   "v": 160.66,
+   "v": 160.59,
    "org": "OpenAI",
    "open": false
   },
   {
+   "name": "Tencent Hy4",
+   "v": 160.33,
+   "org": "Tencent",
+   "open": true
+  },
+  {
    "name": "Muse Ember 1.1",
-   "v": 160.3,
+   "v": 160.16,
    "org": "Meta AI",
    "open": false
   },
   {
    "name": "GPT-5.4 Pro",
-   "v": 160.17,
+   "v": 160.15,
    "org": "OpenAI",
    "open": false
   },
   {
    "name": "Claude Haiku 5.5",
-   "v": 160.1,
+   "v": 160.01,
    "org": "Anthropic",
    "open": false
   },
   {
    "name": "GPT-5.5",
-   "v": 159.97,
+   "v": 159.89,
    "org": "OpenAI",
    "open": false
   },
   {
    "name": "Qwen4-Max",
-   "v": 159.81,
+   "v": 159.73,
    "org": "Alibaba",
    "open": false
   },
   {
    "name": "Claude Opus 4.8",
-   "v": 159.67,
+   "v": 159.63,
    "org": "Anthropic",
    "open": false
   },
   {
-   "name": "DeepSeek V4.1 Flash 1017",
-   "v": 158.85,
-   "org": "DeepSeek",
-   "open": true
-  },
-  {
    "name": "Inkling 2 Small",
-   "v": 158.85,
+   "v": 158.84,
    "org": "Thinking Machines",
    "open": true
   },
   {
+   "name": "DeepSeek V4.1 Flash 1017",
+   "v": 158.81,
+   "org": "DeepSeek",
+   "open": true
+  },
+  {
    "name": "Gemini 3.8 Flash",
-   "v": 158.6,
+   "v": 158.56,
    "org": "Google DeepMind",
    "open": false
   },
   {
    "name": "Kimi K3",
-   "v": 158.41,
+   "v": 158.35,
    "org": "Moonshot",
    "open": true
   },
   {
    "name": "Muse Spark 1.3",
-   "v": 158.33,
+   "v": 158.26,
    "org": "Meta AI",
    "open": false
   },
   {
    "name": "Muse Ember",
-   "v": 158.27,
+   "v": 158.21,
    "org": "Meta AI",
    "open": false
   },
   {
    "name": "Gemini 3.7 Flash",
-   "v": 158.15,
+   "v": 158.1,
    "org": "Google DeepMind",
    "open": false
   },
   {
    "name": "Amazon Ergo",
-   "v": 157.76,
+   "v": 157.72,
    "org": "Amazon",
    "open": true
   },
   {
    "name": "Grok 4.6",
-   "v": 157.75,
+   "v": 157.68,
    "org": "xAI",
    "open": false
   },
   {
    "name": "GPT-5.4",
-   "v": 157.75,
+   "v": 157.67,
    "org": "OpenAI",
    "open": false
   },
   {
    "name": "Qwen 3.8 Max",
-   "v": 157.43,
+   "v": 157.42,
    "org": "Alibaba",
    "open": false
   },
   {
    "name": "GPT-5.2 Pro",
-   "v": 157.34,
+   "v": 157.28,
    "org": "OpenAI",
    "open": false
   },
   {
    "name": "Claude Opus 4.7",
-   "v": 157.31,
+   "v": 157.28,
    "org": "Anthropic",
    "open": false
   },
   {
    "name": "GLM-5.3",
-   "v": 157,
+   "v": 156.94,
    "org": "Z.ai (Zhipu AI)",
    "open": true
   },
@@ -256,14 +268,8 @@
   },
   {
    "name": "GPT-5.6 Luna",
-   "v": 156.8,
+   "v": 156.75,
    "org": "OpenAI",
-   "open": false
-  },
-  {
-   "name": "GLM-5.4",
-   "v": 156.77,
-   "org": "Z.ai (Zhipu AI)",
    "open": false
   },
   {
@@ -273,194 +279,200 @@
    "open": false
   },
   {
+   "name": "GLM-5.4",
+   "v": 156.68,
+   "org": "Z.ai (Zhipu AI)",
+   "open": false
+  },
+  {
    "name": "GPT-6 Luna",
-   "v": 156.74,
+   "v": 156.63,
    "org": "OpenAI",
    "open": false
   },
   {
    "name": "Grok 4.7",
-   "v": 156.46,
+   "v": 156.4,
    "org": "xAI",
    "open": false
   },
   {
    "name": "Claude Opus 4.6",
-   "v": 156.16,
+   "v": 156.13,
    "org": "Anthropic",
    "open": false
   },
   {
    "name": "Gemini 3.1 Pro",
-   "v": 156.07,
+   "v": 156,
    "org": "Google DeepMind",
    "open": false
   },
   {
    "name": "Qwen3.8 Max (0902)",
-   "v": 155.93,
+   "v": 155.91,
    "org": "Alibaba",
    "open": false
   },
   {
    "name": "DeepSeek V4 Pro 0813",
-   "v": 155.86,
+   "v": 155.83,
    "org": "DeepSeek",
    "open": true
   },
   {
    "name": "Muse Spark Open",
-   "v": 155.52,
+   "v": 155.49,
    "org": "Meta AI",
    "open": true
   },
   {
    "name": "Gemini 3.5 Flash",
-   "v": 155.28,
+   "v": 155.29,
    "org": "Google DeepMind",
    "open": false
   },
   {
    "name": "Gemini 3.6 Flash",
-   "v": 155.12,
+   "v": 155.09,
    "org": "Google DeepMind",
    "open": false
   },
   {
    "name": "Mistral Large 4",
-   "v": 154.93,
+   "v": 154.9,
    "org": "Mistral AI",
    "open": true
   },
   {
    "name": "Grok 4.5",
-   "v": 154.91,
+   "v": 154.85,
    "org": "xAI",
    "open": false
   },
   {
    "name": "Muse Spark 1.2",
-   "v": 154.87,
+   "v": 154.79,
    "org": "Meta AI",
    "open": false
   },
   {
    "name": "Muse Spark 1.1",
-   "v": 154.78,
+   "v": 154.74,
    "org": "Meta AI",
    "open": false
   },
   {
    "name": "GPT-5.2",
-   "v": 154.49,
+   "v": 154.48,
    "org": "OpenAI",
    "open": false
   },
   {
    "name": "Qwen3.7-Max",
-   "v": 154.44,
+   "v": 154.4,
    "org": "Alibaba",
    "open": false
   },
   {
    "name": "DeepSeek V4 Flash 0731",
-   "v": 154.33,
+   "v": 154.31,
    "org": "DeepSeek",
    "open": true
   },
   {
    "name": "GLM-5.3-Flash",
-   "v": 153.71,
+   "v": 153.66,
    "org": "Z.ai (Zhipu AI)",
    "open": true
   },
   {
    "name": "GLM-5.2",
-   "v": 153.1,
+   "v": 153.09,
    "org": "Z.ai (Zhipu AI)",
    "open": true
   },
   {
    "name": "Muse Spark",
-   "v": 153.08,
+   "v": 153.06,
    "org": "Meta AI",
    "open": false
   },
   {
-   "name": "Gemini 3 Pro",
-   "v": 152.99,
-   "org": "Google DeepMind",
-   "open": false
-  },
-  {
    "name": "Mistral Large 4 Preview",
-   "v": 152.98,
+   "v": 152.96,
    "org": "Mistral AI",
    "open": true
   },
   {
+   "name": "Gemini 3 Pro",
+   "v": 152.93,
+   "org": "Google DeepMind",
+   "open": false
+  },
+  {
    "name": "Claude Sonnet 4.6",
-   "v": 152.77,
+   "v": 152.75,
    "org": "Anthropic",
    "open": false
   },
   {
    "name": "Gemini 3 Flash",
-   "v": 152.3,
+   "v": 152.27,
    "org": "Google DeepMind",
    "open": false
   },
   {
    "name": "Grok 4.20",
-   "v": 152.21,
+   "v": 152.18,
    "org": "xAI",
    "open": false
   },
   {
    "name": "Kimi K2.6",
-   "v": 151.83,
+   "v": 151.84,
    "org": "Moonshot",
    "open": true
   },
   {
    "name": "Claude Opus 4.5",
-   "v": 151.74,
+   "v": 151.69,
    "org": "Anthropic",
    "open": false
   },
   {
    "name": "Inkling 2 Mini",
-   "v": 151.58,
+   "v": 151.55,
    "org": "Thinking Machines",
    "open": true
   },
   {
    "name": "GPT-5 Pro",
-   "v": 151.4,
+   "v": 151.38,
    "org": "OpenAI",
    "open": false
   },
   {
    "name": "Qwen 3.8 27B",
-   "v": 151.34,
+   "v": 151.31,
    "org": "Alibaba",
    "open": true
   },
   {
    "name": "Qwen4-35B-A3B",
-   "v": 151.26,
+   "v": 151.21,
    "org": "Alibaba",
    "open": false
   },
   {
    "name": "Kimi K2.7 Code",
-   "v": 151.22,
+   "v": 151.18,
    "org": "Moonshot",
    "open": true
   },
   {
    "name": "Beam 1.0",
-   "v": 151.17,
+   "v": 151.13,
    "org": "Reflection",
    "open": true
   },
@@ -472,19 +484,19 @@
   },
   {
    "name": "Inkling-Small",
-   "v": 150.78,
+   "v": 150.75,
    "org": "Thinking Machines",
    "open": true
   },
   {
    "name": "GLM-5.1",
-   "v": 150.68,
+   "v": 150.66,
    "org": "Z.ai (Zhipu AI)",
    "open": true
   },
   {
    "name": "DeepSeek-V4-Pro",
-   "v": 150.21,
+   "v": 150.2,
    "org": "DeepSeek",
    "open": true
   },
@@ -502,25 +514,25 @@
   },
   {
    "name": "Qwen 3.6 Max (Preview)",
-   "v": 149.78,
+   "v": 149.76,
    "org": "Alibaba",
    "open": false
   },
   {
    "name": "GPT-5.4 Mini",
-   "v": 149.47,
+   "v": 149.44,
    "org": "OpenAI",
    "open": false
   },
   {
    "name": "Qwen 3.6 Plus",
-   "v": 148.93,
+   "v": 148.91,
    "org": "Alibaba",
    "open": false
   },
   {
    "name": "MiniMax-M3",
-   "v": 148.87,
+   "v": 148.83,
    "org": "MiniMax",
    "open": true
   },
@@ -532,79 +544,79 @@
   },
   {
    "name": "Inkling",
-   "v": 148.47,
+   "v": 148.46,
    "org": "Thinking Machines",
    "open": true
   },
   {
    "name": "Qwen3.7-Plus",
-   "v": 147.99,
+   "v": 148.02,
    "org": "Alibaba",
    "open": false
   },
   {
    "name": "Qwen3.5 397B-A17B",
-   "v": 147.93,
+   "v": 147.89,
    "org": "Alibaba",
    "open": true
   },
   {
    "name": "Claude Sonnet 4.5",
-   "v": 147.52,
+   "v": 147.54,
    "org": "Anthropic",
    "open": false
   },
   {
    "name": "o3-pro",
-   "v": 147.41,
+   "v": 147.42,
    "org": "OpenAI",
    "open": false
   },
   {
-   "name": "Nemotron 3 Ultra",
-   "v": 147.33,
-   "org": "Nvidia",
-   "open": true
-  },
-  {
    "name": "Qwen 3.5 Plus (hosted 397B-A17B)",
-   "v": 147.32,
+   "v": 147.29,
    "org": "Alibaba",
    "open": false
   },
   {
+   "name": "Nemotron 3 Ultra",
+   "v": 147.29,
+   "org": "Nvidia",
+   "open": true
+  },
+  {
    "name": "o3",
-   "v": 147.03,
+   "v": 147.05,
    "org": "OpenAI",
    "open": false
   },
   {
    "name": "Grok 4",
-   "v": 146.89,
+   "v": 146.9,
    "org": "xAI",
    "open": false
   },
   {
-   "name": "DeepSeek-V4-Flash",
-   "v": 146.88,
-   "org": "DeepSeek",
-   "open": true
-  },
-  {
    "name": "Qwen3.6 27B",
-   "v": 146.83,
+   "v": 146.86,
    "org": "Alibaba",
    "open": true
   },
   {
+   "name": "DeepSeek-V4-Flash",
+   "v": 146.84,
+   "org": "DeepSeek",
+   "open": true
+  },
+  {
    "name": "GPT-5.4 Nano",
-   "v": 146.5,
+   "v": 146.55,
    "org": "OpenAI",
    "open": false
   },
   {
    "name": "GLM-5",
-   "v": 146.49,
+   "v": 146.47,
    "org": "Z.ai (Zhipu AI)",
    "open": true
   },
@@ -616,19 +628,19 @@
   },
   {
    "name": "GPT-5 mini",
-   "v": 146.12,
+   "v": 146.14,
    "org": "OpenAI",
    "open": false
   },
   {
    "name": "Doubao Seed 1.8",
-   "v": 145.62,
+   "v": 145.69,
    "org": "ByteDance",
    "open": false
   },
   {
    "name": "Kimi K2 Thinking",
-   "v": 145.52,
+   "v": 145.53,
    "org": "Moonshot",
    "open": true
   },
@@ -640,19 +652,19 @@
   },
   {
    "name": "Gemma 4 31B IT",
-   "v": 145.5,
+   "v": 145.48,
    "org": "Google DeepMind",
    "open": true
   },
   {
    "name": "o4-mini",
-   "v": 145.3,
+   "v": 145.32,
    "org": "OpenAI",
    "open": false
   },
   {
    "name": "Gemini 2.5 Pro (Jun 2025)",
-   "v": 144.93,
+   "v": 144.91,
    "org": "Google DeepMind",
    "open": false
   },
@@ -664,187 +676,187 @@
   },
   {
    "name": "Gemini 3.1 Flash-Lite",
-   "v": 144.59,
+   "v": 144.63,
    "org": "Google",
    "open": false
   },
   {
    "name": "DeepSeek-V3.2-Exp",
-   "v": 144.4,
+   "v": 144.43,
    "org": "DeepSeek",
    "open": true
   },
   {
    "name": "Grok 4 Fast",
-   "v": 144.27,
+   "v": 144.29,
    "org": "xAI",
    "open": false
   },
   {
    "name": "Qwen 3.6 35B-A3B",
-   "v": 144.21,
+   "v": 144.22,
+   "org": "Alibaba",
+   "open": true
+  },
+  {
+   "name": "Qwen3.5-35B-A3B",
+   "v": 144.07,
    "org": "Alibaba",
    "open": true
   },
   {
    "name": "Gemini 2.5 Pro (Mar 2025)",
-   "v": 144.03,
+   "v": 144.02,
    "org": "Google DeepMind",
    "open": false
   },
   {
-   "name": "Qwen3.5-35B-A3B",
-   "v": 144.02,
-   "org": "Alibaba",
-   "open": true
-  },
-  {
    "name": "Qwen 3.5 Flash (hosted 35B-A3B)",
-   "v": 143.97,
+   "v": 144,
    "org": "Alibaba",
    "open": false
   },
   {
    "name": "Qwen 3.6 Flash",
-   "v": 143.9,
+   "v": 143.93,
    "org": "Alibaba",
    "open": false
   },
   {
    "name": "GLM-4.7",
-   "v": 143.38,
+   "v": 143.39,
    "org": "Z.ai (Zhipu AI)",
    "open": true
   },
   {
    "name": "Qwen3-235B-A22B-Thinking (Jul 2025)",
-   "v": 143.32,
+   "v": 143.31,
    "org": "Alibaba",
    "open": true
   },
   {
    "name": "Claude Opus 4",
-   "v": 142.76,
+   "v": 142.78,
    "org": "Anthropic",
    "open": false
   },
   {
    "name": "Qwen3-Max",
-   "v": 142.46,
+   "v": 142.48,
    "org": "Alibaba",
    "open": false
   },
   {
    "name": "Claude Haiku 4.5",
-   "v": 142.02,
+   "v": 142.04,
    "org": "Anthropic",
    "open": false
   },
   {
    "name": "Gemini 2.5 Flash (Sep 2025)",
-   "v": 141.9,
+   "v": 141.96,
    "org": "Google DeepMind",
    "open": false
   },
   {
    "name": "Claude Sonnet 4",
-   "v": 141.82,
+   "v": 141.85,
    "org": "Anthropic",
    "open": false
   },
   {
    "name": "Gemma 4 26B A4B",
-   "v": 141.77,
+   "v": 141.78,
    "org": "Google DeepMind",
    "open": true
   },
   {
    "name": "Gemini 2.5 Flash (May 2025)",
-   "v": 141.55,
+   "v": 141.59,
    "org": "Google DeepMind",
    "open": false
   },
   {
-   "name": "o1",
-   "v": 141.23,
-   "org": "OpenAI",
-   "open": false
-  },
-  {
    "name": "Kimi K2 (Jul 2025)",
-   "v": 141.21,
+   "v": 141.28,
    "org": "Moonshot",
    "open": true
   },
   {
+   "name": "o1",
+   "v": 141.24,
+   "org": "OpenAI",
+   "open": false
+  },
+  {
    "name": "Claude 3.7 Sonnet",
-   "v": 141.02,
+   "v": 141.04,
    "org": "Anthropic",
    "open": false
   },
   {
    "name": "DeepSeek-V3.1",
-   "v": 140.87,
+   "v": 140.88,
    "org": "DeepSeek",
    "open": true
   },
   {
    "name": "Gemini 2.5 Flash (Jun 2025)",
-   "v": 140.8,
+   "v": 140.79,
+   "org": "Google DeepMind",
+   "open": false
+  },
+  {
+   "name": "Gemini 2.5 Flash (Apr 2025)",
+   "v": 140.79,
    "org": "Google DeepMind",
    "open": false
   },
   {
    "name": "o3-mini",
-   "v": 140.77,
+   "v": 140.78,
    "org": "OpenAI",
    "open": false
   },
   {
-   "name": "Gemini 2.5 Flash (Apr 2025)",
-   "v": 140.76,
-   "org": "Google DeepMind",
-   "open": false
-  },
-  {
    "name": "DeepSeek-R1 (May 2025)",
-   "v": 140.74,
+   "v": 140.76,
    "org": "DeepSeek",
    "open": true
   },
   {
    "name": "Gemini 2.5 Pro (May 2025)",
-   "v": 140.56,
+   "v": 140.6,
    "org": "Google DeepMind",
    "open": false
   },
   {
    "name": "gpt-oss-120b",
-   "v": 140.24,
+   "v": 140.27,
    "org": "OpenAI",
    "open": true
   },
   {
    "name": "Mistral Medium 3.5",
-   "v": 140.22,
+   "v": 140.23,
    "org": "Mistral AI",
    "open": true
   },
   {
    "name": "Grok-3 mini",
-   "v": 139.97,
+   "v": 139.98,
    "org": "xAI",
    "open": false
   },
   {
    "name": "Qwen3.5-9B",
-   "v": 139.58,
+   "v": 139.64,
    "org": "Alibaba",
    "open": true
   },
   {
    "name": "GPT-5 nano",
-   "v": 139.26,
+   "v": 139.33,
    "org": "OpenAI",
    "open": false
   },
@@ -856,62 +868,68 @@
   },
   {
    "name": "Qwen3-30B-A3B-Thinking (Jul 2025)",
-   "v": 138.48,
+   "v": 138.51,
    "org": "Alibaba",
    "open": true
   },
   {
    "name": "Qwen3-235B-A22B",
-   "v": 138.42,
+   "v": 138.44,
    "org": "Alibaba",
    "open": true
   },
   {
    "name": "Qwen3-235B-A22B-Instruct (Jul 2025)",
-   "v": 138.02,
+   "v": 138,
    "org": "Alibaba",
    "open": true
   },
   {
    "name": "Grok 3",
-   "v": 137.62,
+   "v": 137.64,
    "org": "xAI",
    "open": false
   },
   {
    "name": "Qwen3-32B",
-   "v": 136.96,
+   "v": 137,
    "org": "Alibaba",
    "open": true
   },
   {
    "name": "QwQ-32B",
-   "v": 136.58,
+   "v": 136.63,
    "org": "Alibaba",
    "open": true
   },
   {
    "name": "GPT-4.5",
-   "v": 136.45,
+   "v": 136.5,
    "org": "OpenAI",
    "open": false
   },
   {
    "name": "Qwen3-14B",
-   "v": 136.22,
+   "v": 136.29,
    "org": "Alibaba",
    "open": true
   },
   {
    "name": "GPT-4.1",
-   "v": 136.18,
+   "v": 136.21,
    "org": "OpenAI",
    "open": false
   },
   {
    "name": "Gemini 2.0 Pro",
-   "v": 135.47,
+   "v": 135.51,
    "org": "Google DeepMind",
+   "open": false
+  },
+  {
+   "name": "o1-mini",
+   "v": 135.33,
+   "org": "OpenAI",
    "open": false
   },
   {
@@ -921,98 +939,92 @@
    "open": true
   },
   {
-   "name": "o1-mini",
-   "v": 135.31,
-   "org": "OpenAI",
-   "open": false
-  },
-  {
    "name": "gpt-oss-20b",
-   "v": 135.06,
+   "v": 135.11,
    "org": "OpenAI",
    "open": true
   },
   {
    "name": "Qwen3-30B-A3B-Instruct (Jul 2025)",
-   "v": 134.95,
+   "v": 135,
    "org": "Alibaba",
    "open": true
   },
   {
    "name": "GPT-4.1 mini",
-   "v": 134.39,
+   "v": 134.43,
    "org": "OpenAI",
    "open": false
   },
   {
    "name": "Qwen3-30B-A3B",
-   "v": 134.36,
+   "v": 134.39,
    "org": "Alibaba",
    "open": true
   },
   {
    "name": "Gemini 2.0 Flash (Feb 2025)",
-   "v": 134.07,
+   "v": 134.09,
    "org": "Google DeepMind,Google",
    "open": false
   },
   {
    "name": "Gemini 2.0 Flash Thinking (Jan 2025)",
-   "v": 133.8,
+   "v": 133.85,
    "org": "Google DeepMind,Google",
    "open": false
   },
   {
    "name": "o1-preview",
-   "v": 133.51,
+   "v": 133.55,
    "org": "OpenAI",
    "open": false
   },
   {
    "name": "Claude 3.5 Sonnet (October 2024)",
-   "v": 133.22,
+   "v": 133.23,
    "org": "Anthropic",
    "open": false
   },
   {
    "name": "Gemini 2.5 Flash-Lite (Jun 2025)",
-   "v": 133.06,
+   "v": 133.08,
    "org": "Google DeepMind",
    "open": false
   },
   {
    "name": "Mistral Medium 3",
-   "v": 132.88,
+   "v": 132.92,
    "org": "Mistral AI",
    "open": false
   },
   {
    "name": "Qwen3-8B",
-   "v": 132.32,
+   "v": 132.37,
    "org": "Alibaba",
    "open": true
   },
   {
    "name": "Llama 4 Maverick",
-   "v": 132.28,
+   "v": 132.32,
    "org": "Meta AI",
    "open": true
   },
   {
    "name": "DeepSeek-V3",
-   "v": 131.66,
+   "v": 131.68,
    "org": "DeepSeek",
    "open": true
   },
   {
    "name": "Qwen2.5-Max",
-   "v": 131.2,
+   "v": 131.23,
    "org": "Alibaba",
    "open": false
   },
   {
    "name": "Gemini 1.5 Pro (Sept 2024)",
-   "v": 130.56,
+   "v": 130.58,
    "org": "Google DeepMind",
    "open": false
   },
@@ -1024,55 +1036,55 @@
   },
   {
    "name": "Grok-2 (Dec 2024)",
-   "v": 129.8,
+   "v": 129.84,
    "org": "xAI",
    "open": false
   },
   {
    "name": "Phi-4",
-   "v": 129.3,
+   "v": 129.35,
    "org": "Microsoft Research",
    "open": true
   },
   {
    "name": "GPT-4o (Nov 2024)",
-   "v": 128.75,
+   "v": 128.78,
    "org": "OpenAI",
    "open": false
   },
   {
    "name": "GPT-4o (May 2024)",
-   "v": 128.12,
+   "v": 128.16,
    "org": "OpenAI",
    "open": false
   },
   {
    "name": "Llama 3.1-405B",
-   "v": 127.95,
+   "v": 127.97,
    "org": "Meta AI",
    "open": true
   },
   {
    "name": "Llama 4 Scout",
-   "v": 127.76,
+   "v": 127.85,
    "org": "Meta AI",
    "open": true
   },
   {
    "name": "Gemma 3 27B",
-   "v": 127.7,
+   "v": 127.76,
    "org": "Google DeepMind",
    "open": true
   },
   {
    "name": "Qwen2.5-72B",
-   "v": 127.3,
+   "v": 127.34,
    "org": "Alibaba",
    "open": true
   },
   {
    "name": "GPT-4o (Aug 2024)",
-   "v": 127.19,
+   "v": 127.22,
    "org": "OpenAI",
    "open": false
   },
@@ -1084,25 +1096,25 @@
   },
   {
    "name": "GPT-4.1 nano",
-   "v": 127.03,
+   "v": 127.08,
    "org": "OpenAI",
    "open": false
   },
   {
    "name": "Mistral Large 2 (Jul 2024)",
-   "v": 126.49,
+   "v": 126.53,
    "org": "Mistral AI",
    "open": true
   },
   {
    "name": "Llama 3.3 70B",
-   "v": 126.21,
+   "v": 126.27,
    "org": "Meta AI",
    "open": true
   },
   {
    "name": "GPT-4 Turbo (Apr 2024)",
-   "v": 125.91,
+   "v": 125.95,
    "org": "OpenAI",
    "open": false
   },
@@ -1114,31 +1126,31 @@
   },
   {
    "name": "Gemini 1.5 Pro (May 2024)",
-   "v": 125.47,
+   "v": 125.55,
    "org": "Google DeepMind",
    "open": false
   },
   {
    "name": "GPT-4 Turbo (Nov 2023)",
-   "v": 124.84,
+   "v": 124.86,
    "org": "OpenAI",
    "open": false
   },
   {
    "name": "Claude 3.5 Haiku",
-   "v": 124.8,
+   "v": 124.81,
    "org": "Anthropic",
    "open": false
   },
   {
    "name": "Llama 3.1-70B",
-   "v": 124.78,
+   "v": 124.8,
    "org": "Meta AI",
    "open": true
   },
   {
    "name": "GPT-4o mini",
-   "v": 123.95,
+   "v": 124,
    "org": "OpenAI",
    "open": false
   },
@@ -1150,469 +1162,469 @@
   },
   {
    "name": "Qwen2-72B",
-   "v": 122.49,
+   "v": 122.5,
    "org": "Alibaba",
    "open": true
   },
   {
    "name": "GPT-4 (Mar 2023)",
-   "v": 121.58,
+   "v": 121.62,
    "org": "OpenAI",
    "open": false
   },
   {
    "name": "Llama 3-70B",
-   "v": 121.49,
+   "v": 121.55,
    "org": "Meta AI",
    "open": true
   },
   {
    "name": "DeepSeek-V2 (MoE-236B, May 2024)",
-   "v": 120.84,
+   "v": 120.89,
    "org": "DeepSeek",
    "open": true
   },
   {
    "name": "Gemini 1.5 Flash (May 2024)",
-   "v": 120.75,
+   "v": 120.79,
    "org": "Google DeepMind",
    "open": false
   },
   {
    "name": "Mistral Large",
-   "v": 120.13,
+   "v": 120.09,
    "org": "Mistral AI",
    "open": false
   },
   {
    "name": "GPT-4 (Jun 2023)",
-   "v": 119.91,
+   "v": 119.93,
    "org": "OpenAI",
    "open": false
   },
   {
    "name": "Claude 3 Sonnet",
-   "v": 119.82,
+   "v": 119.89,
    "org": "Anthropic",
    "open": false
   },
   {
+   "name": "Qwen2.5-Coder-32B",
+   "v": 118.98,
+   "org": "Alibaba",
+   "open": true
+  },
+  {
    "name": "Mixtral 8x22B",
-   "v": 118.83,
+   "v": 118.87,
    "org": "Mistral AI",
    "open": true
   },
   {
    "name": "Gemma 2 27B",
-   "v": 118.81,
+   "v": 118.85,
    "org": "Google DeepMind",
    "open": true
   },
   {
-   "name": "Qwen2.5-Coder-32B",
-   "v": 118.76,
-   "org": "Alibaba",
-   "open": true
-  },
-  {
    "name": "Claude 3 Haiku",
-   "v": 117.91,
+   "v": 117.99,
    "org": "Anthropic",
    "open": false
   },
   {
    "name": "Claude 2",
-   "v": 117.32,
+   "v": 117.43,
    "org": "Anthropic",
    "open": false
   },
   {
    "name": "phi-3-small 7.4B",
-   "v": 116.34,
-   "org": "Microsoft",
-   "open": true
-  },
-  {
-   "name": "phi-3-medium 14B",
-   "v": 114.22,
+   "v": 116.5,
    "org": "Microsoft",
    "open": true
   },
   {
    "name": "Claude Instant",
-   "v": 114.2,
+   "v": 114.46,
    "org": "Anthropic",
    "open": false
   },
   {
    "name": "PaLM 2-L",
-   "v": 114.13,
+   "v": 114.28,
+   "org": "",
+   "open": false
+  },
+  {
+   "name": "phi-3-medium 14B",
+   "v": 114.27,
+   "org": "Microsoft",
+   "open": true
+  },
+  {
+   "name": "Qwen2.5-Coder-14B",
+   "v": 114.16,
    "org": "",
    "open": false
   },
   {
    "name": "Mistral NeMo",
-   "v": 114.01,
+   "v": 114.05,
    "org": "Mistral AI",
    "open": true
   },
   {
-   "name": "Qwen2.5-Coder-14B",
-   "v": 113.9,
-   "org": "",
-   "open": false
-  },
-  {
    "name": "Mixtral 8x7B",
-   "v": 113.31,
+   "v": 113.44,
    "org": "Mistral AI",
    "open": true
   },
   {
    "name": "GPT-3.5 Turbo (Jan 2024)",
-   "v": 113,
+   "v": 113.06,
    "org": "OpenAI",
    "open": false
   },
   {
    "name": "GPT-3.5 Turbo (Nov 2023)",
-   "v": 112.79,
+   "v": 112.84,
    "org": "OpenAI",
    "open": false
   },
   {
    "name": "Gemma 2 9B",
-   "v": 112.56,
+   "v": 112.57,
    "org": "Google DeepMind",
    "open": true
   },
   {
    "name": "Llama 3.1-8B",
-   "v": 111.04,
+   "v": 111.06,
    "org": "Meta AI",
    "open": true
   },
   {
    "name": "phi-3-mini 3.8B",
-   "v": 110.79,
+   "v": 110.88,
    "org": "Microsoft",
    "open": true
   },
   {
    "name": "Stable Beluga 2",
-   "v": 109.62,
+   "v": 109.79,
    "org": "Stability AI",
    "open": true
   },
   {
    "name": "Llama 3-8B",
-   "v": 109.29,
+   "v": 109.42,
    "org": "Meta AI",
    "open": true
   },
   {
    "name": "Qwen2.5-Coder (7B)",
-   "v": 107.84,
+   "v": 108.05,
    "org": "Alibaba",
    "open": true
   },
   {
    "name": "Falcon-180B",
-   "v": 107.33,
+   "v": 107.46,
    "org": "Technology Innovation Institute",
    "open": true
   },
   {
    "name": "GPT-3.5 Turbo (Jun 2023)",
-   "v": 106.37,
+   "v": 106.54,
    "org": "OpenAI",
    "open": false
   },
   {
    "name": "Llama 2-70B",
-   "v": 106.03,
+   "v": 106.19,
    "org": "Meta AI",
    "open": true
   },
   {
    "name": "Gemma 7B",
-   "v": 103.59,
+   "v": 103.76,
    "org": "Google DeepMind",
    "open": true
   },
   {
    "name": "Mistral 7B v0.1",
-   "v": 103.2,
+   "v": 103.44,
    "org": "Mistral AI",
    "open": true
   },
   {
    "name": "Yi-9B",
-   "v": 102.62,
+   "v": 102.94,
    "org": "",
    "open": false
   },
   {
    "name": "Qwen-14B",
-   "v": 102.16,
+   "v": 102.45,
    "org": "Alibaba",
    "open": true
   },
   {
    "name": "LLaMA-65B",
-   "v": 102.01,
+   "v": 102.15,
    "org": "Meta AI",
    "open": true
   },
   {
    "name": "DeepSeek-Coder-V2-Lite-Base",
-   "v": 99.93,
+   "v": 100.3,
    "org": "",
    "open": false
   },
   {
-   "name": "Nemotron-4 15B",
-   "v": 99.76,
-   "org": "Nvidia",
-   "open": false
-  },
-  {
    "name": "Falcon 2 11B",
-   "v": 99.75,
+   "v": 100.02,
    "org": "Technology Innovation Institute",
    "open": true
   },
   {
+   "name": "Nemotron-4 15B",
+   "v": 100,
+   "org": "Nvidia",
+   "open": false
+  },
+  {
    "name": "internlm-20b",
-   "v": 99.45,
+   "v": 99.63,
    "org": "",
    "open": false
   },
   {
    "name": "PaLM 2-M",
-   "v": 98.68,
+   "v": 98.78,
    "org": "",
    "open": false
   },
   {
    "name": "Qwen2.5-Coder-3B",
-   "v": 97.29,
+   "v": 97.89,
    "org": "",
    "open": false
   },
   {
    "name": "LLaMA-33B",
-   "v": 97.03,
+   "v": 97.41,
    "org": "Meta AI",
    "open": true
   },
   {
    "name": "Llama 2-13B",
-   "v": 96.98,
+   "v": 97.32,
    "org": "Meta AI",
    "open": true
   },
   {
    "name": "Phi-2",
-   "v": 96.82,
+   "v": 97.15,
    "org": "Microsoft",
    "open": true
   },
   {
    "name": "StarCoder 2 15B",
-   "v": 96.69,
+   "v": 97.07,
    "org": "Hugging Face,ServiceNow,Nvidia,BigCode",
    "open": true
   },
   {
    "name": "Yi 6B",
-   "v": 94.83,
+   "v": 95.29,
    "org": "01.AI",
    "open": true
   },
   {
    "name": "Llama 2-34B",
-   "v": 94.66,
+   "v": 94.92,
    "org": "Meta AI",
    "open": false
   },
   {
    "name": "PaLM 2-S",
-   "v": 94.53,
+   "v": 94.72,
    "org": "",
    "open": false
   },
   {
    "name": "Baichuan2-13B",
-   "v": 92.43,
+   "v": 92.89,
    "org": "Baichuan",
    "open": true
   },
   {
    "name": "Falcon-40B",
-   "v": 91.44,
+   "v": 91.76,
    "org": "Technology Innovation Institute",
    "open": true
   },
   {
-   "name": "Qwen-7B",
-   "v": 89.89,
-   "org": "Alibaba",
-   "open": true
-  },
-  {
    "name": "Qwen2.5-Coder (1.5B)",
-   "v": 89.79,
+   "v": 90.36,
    "org": "Alibaba",
    "open": true
   },
   {
-   "name": "LLaMA-13B",
-   "v": 86.06,
-   "org": "Meta AI",
+   "name": "Qwen-7B",
+   "v": 90.22,
+   "org": "Alibaba",
    "open": true
   },
   {
    "name": "MPT-30B",
-   "v": 86.06,
+   "v": 86.54,
    "org": "MosaicML",
    "open": true
   },
   {
+   "name": "LLaMA-13B",
+   "v": 86.52,
+   "org": "Meta AI",
+   "open": true
+  },
+  {
    "name": "internlm-7b",
-   "v": 85.47,
+   "v": 85.9,
    "org": "",
    "open": false
   },
   {
    "name": "Baichuan 2-7B",
-   "v": 84.42,
+   "v": 84.87,
    "org": "Baichuan",
    "open": true
   },
   {
    "name": "INTELLECT-1",
-   "v": 84.21,
+   "v": 84.63,
    "org": "Prime Intellect,Hugging Face,Arcee AI",
    "open": false
   },
   {
    "name": "Llama 2-7B",
-   "v": 84.07,
+   "v": 84.61,
    "org": "Meta AI",
    "open": true
   },
   {
    "name": "LLaMA-7B",
-   "v": 78.35,
+   "v": 78.9,
    "org": "Meta AI",
    "open": true
   },
   {
    "name": "DeepSeek Coder 33B",
-   "v": 77.27,
+   "v": 77.89,
    "org": "DeepSeek,Peking University",
    "open": true
   },
   {
    "name": "vicuna-13b-v1.1",
-   "v": 77.04,
+   "v": 77.62,
    "org": "",
    "open": false
   },
   {
    "name": "Gemma 2B",
-   "v": 76.73,
+   "v": 77.26,
    "org": "Google DeepMind",
    "open": true
   },
   {
    "name": "CodeQwen1.5-7B",
-   "v": 76.01,
+   "v": 76.51,
    "org": "",
    "open": false
   },
   {
    "name": "chatglm2-6b",
-   "v": 74.71,
+   "v": 75.39,
    "org": "",
    "open": false
   },
   {
    "name": "MPT-7B",
-   "v": 74.66,
+   "v": 75.2,
    "org": "MosaicML",
    "open": true
   },
   {
    "name": "Falcon-7B",
-   "v": 74.34,
+   "v": 74.87,
    "org": "Technology Innovation Institute",
    "open": true
   },
   {
    "name": "StarCoder 2 7B",
-   "v": 73.53,
+   "v": 74.25,
    "org": "Hugging Face,ServiceNow,Nvidia,BigCode",
    "open": true
   },
   {
    "name": "XGen-7B",
-   "v": 71.45,
+   "v": 72,
    "org": "Salesforce",
    "open": true
   },
   {
    "name": "Phi-1.5",
-   "v": 69.47,
+   "v": 70.2,
    "org": "Microsoft",
    "open": true
   },
   {
    "name": "Qwen2.5-Coder-0.5B",
-   "v": 69.31,
+   "v": 70.01,
    "org": "",
    "open": false
   },
   {
    "name": "DeepSeek Coder 6.7B",
-   "v": 68.68,
+   "v": 69.34,
    "org": "DeepSeek,Peking University",
    "open": true
   },
   {
    "name": "StarCoder 2 3B",
-   "v": 67.77,
+   "v": 68.52,
    "org": "Hugging Face,ServiceNow,Nvidia,BigCode",
    "open": true
   },
   {
    "name": "open_llama_7b",
-   "v": 65.68,
+   "v": 66.21,
    "org": "",
    "open": false
   },
   {
    "name": "Qwen-1_8B",
-   "v": 61.18,
+   "v": 61.86,
    "org": "",
    "open": false
   },
   {
    "name": "RedPajama-INCITE-7B-Base",
-   "v": 59.19,
+   "v": 59.79,
    "org": "",
    "open": false
   },
   {
    "name": "Dolly 2.0-12b",
-   "v": 57.1,
+   "v": 57.93,
    "org": "Databricks",
    "open": true
   },
   {
    "name": "Cerebras-GPT-13B",
-   "v": 50.76,
+   "v": 51.46,
    "org": "Cerebras Systems",
    "open": true
   }

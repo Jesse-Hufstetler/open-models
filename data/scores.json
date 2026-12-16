@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-15T01:59:40.002Z",
+ "fetched": "2026-12-16T02:26:04.071Z",
  "source": "Artificial Analysis",
  "models": [
   {
@@ -4193,6 +4193,16 @@
    "tps": null
   },
   {
+   "name": "DeepSeek V4.1 Flash 1214 (Max)",
+   "slug": "deepseek-v4-1-flash",
+   "creator": "DeepSeek",
+   "released": "2026-12-14",
+   "intelligence": 41,
+   "coding": null,
+   "agentic": null,
+   "tps": null
+  },
+  {
    "name": "Llama 3.2 Instruct 1B",
    "slug": "llama-3-2-instruct-1b",
    "creator": "Meta",
@@ -6934,7 +6944,7 @@
   },
   {
    "name": "DeepSeek V4.1 Flash (Max)",
-   "slug": "deepseek-v4-1-flash",
+   "slug": "deepseek-v4-1-flash-0910",
    "creator": "DeepSeek",
    "released": "2026-09-10",
    "intelligence": null,
@@ -7947,7 +7957,7 @@
    "slug": "gemma-4-12b",
    "creator": "Google",
    "released": "2026-06-03",
-   "intelligence": null,
+   "intelligence": 3,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -7987,16 +7997,6 @@
    "slug": "grok-3-mini-reasoning",
    "creator": "SpaceXAI",
    "released": "2025-02-19",
-   "intelligence": null,
-   "coding": null,
-   "agentic": null,
-   "tps": null
-  },
-  {
-   "name": "Llama 2 Chat 7B",
-   "slug": "llama-2-chat-7b",
-   "creator": "Meta",
-   "released": "2023-07-18",
    "intelligence": null,
    "coding": null,
    "agentic": null,
