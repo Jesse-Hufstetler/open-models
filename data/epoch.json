@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-16T02:26:04.075Z",
+ "fetched": "2026-12-16T17:21:14.901Z",
  "source": "Epoch AI (CC BY 4.0)",
  "eci": [
   {
@@ -1637,6 +1637,10 @@
   {
    "name": "gemma-4-31B-it-self-hosted",
    "v": 86.5530303030303
+  },
+  {
+   "name": "gemma-4-31B-it-qat-w4a16-ct",
+   "v": 85.16414141414141
   },
   {
    "name": "muse-ember-1.1_max",
