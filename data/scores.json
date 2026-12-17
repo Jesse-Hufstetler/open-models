@@ -1,11 +1,11 @@
 {
- "fetched": "2026-12-16T02:26:04.071Z",
+ "fetched": "2026-12-17T13:19:24.265Z",
  "source": "Artificial Analysis",
  "models": [
   {
    "name": "GLM-4.5V (Non-reasoning)",
    "slug": "glm-4-5v",
-   "creator": "Z AI",
+   "creator": "Z.ai",
    "released": "2025-08-11",
    "intelligence": null,
    "coding": null,
@@ -715,7 +715,7 @@
   {
    "name": "GLM-5-Turbo",
    "slug": "glm-5-turbo",
-   "creator": "Z AI",
+   "creator": "Z.ai",
    "released": "2026-03-15",
    "intelligence": null,
    "coding": null,
@@ -835,7 +835,7 @@
   {
    "name": "GLM-5.3-Flash (Max)",
    "slug": "glm-5-3-flash",
-   "creator": "Z AI",
+   "creator": "Z.ai",
    "released": "2026-08-26",
    "intelligence": 28,
    "coding": null,
@@ -925,7 +925,7 @@
   {
    "name": "GLM-4.5 (Reasoning)",
    "slug": "glm-4.5",
-   "creator": "Z AI",
+   "creator": "Z.ai",
    "released": "2025-07-28",
    "intelligence": null,
    "coding": null,
@@ -1185,7 +1185,7 @@
   {
    "name": "GLM 5V Turbo (Reasoning)",
    "slug": "glm-5v-turbo",
-   "creator": "Z AI",
+   "creator": "Z.ai",
    "released": "2026-04-01",
    "intelligence": null,
    "coding": null,
@@ -1385,7 +1385,7 @@
   {
    "name": "GLM-5.4 (Low)",
    "slug": "glm-5-4-low",
-   "creator": "Z AI",
+   "creator": "Z.ai",
    "released": "2026-12-02",
    "intelligence": 31,
    "coding": null,
@@ -1465,7 +1465,7 @@
   {
    "name": "GLM-4.7-Flash (Reasoning)",
    "slug": "glm-4-7-flash",
-   "creator": "Z AI",
+   "creator": "Z.ai",
    "released": "2026-01-19",
    "intelligence": null,
    "coding": null,
@@ -1635,7 +1635,7 @@
   {
    "name": "GLM-4.5V (Reasoning)",
    "slug": "glm-4-5v-reasoning",
-   "creator": "Z AI",
+   "creator": "Z.ai",
    "released": "2025-08-11",
    "intelligence": null,
    "coding": null,
@@ -2085,7 +2085,7 @@
   {
    "name": "GLM-5 (Reasoning)",
    "slug": "glm-5",
-   "creator": "Z AI",
+   "creator": "Z.ai",
    "released": "2026-02-11",
    "intelligence": null,
    "coding": null,
@@ -2165,7 +2165,7 @@
   {
    "name": "GLM-4.6V (Non-reasoning)",
    "slug": "glm-4-6v",
-   "creator": "Z AI",
+   "creator": "Z.ai",
    "released": "2025-12-08",
    "intelligence": null,
    "coding": null,
@@ -2925,7 +2925,7 @@
   {
    "name": "GLM-5.1 (Reasoning)",
    "slug": "glm-5-1",
-   "creator": "Z AI",
+   "creator": "Z.ai",
    "released": "2026-04-07",
    "intelligence": null,
    "coding": null,
@@ -3035,7 +3035,7 @@
   {
    "name": "GLM-4.5-Air",
    "slug": "glm-4-5-air",
-   "creator": "Z AI",
+   "creator": "Z.ai",
    "released": "2025-07-28",
    "intelligence": null,
    "coding": null,
@@ -3425,7 +3425,7 @@
   {
    "name": "GLM-4.6 (Reasoning)",
    "slug": "glm-4-6-reasoning",
-   "creator": "Z AI",
+   "creator": "Z.ai",
    "released": "2025-09-30",
    "intelligence": null,
    "coding": null,
@@ -3615,7 +3615,7 @@
   {
    "name": "GLM-4.7 (Reasoning)",
    "slug": "glm-4-7",
-   "creator": "Z AI",
+   "creator": "Z.ai",
    "released": "2025-12-22",
    "intelligence": null,
    "coding": null,
@@ -4235,7 +4235,7 @@
   {
    "name": "GLM-4.7 (Non-reasoning)",
    "slug": "glm-4-7-non-reasoning",
-   "creator": "Z AI",
+   "creator": "Z.ai",
    "released": "2025-12-22",
    "intelligence": null,
    "coding": null,
@@ -4775,7 +4775,7 @@
   {
    "name": "GLM-5.1 (Non-reasoning)",
    "slug": "glm-5-1-non-reasoning",
-   "creator": "Z AI",
+   "creator": "Z.ai",
    "released": "2026-04-07",
    "intelligence": null,
    "coding": null,
@@ -4805,7 +4805,7 @@
   {
    "name": "GLM-4.6 (Non-reasoning)",
    "slug": "glm-4-6",
-   "creator": "Z AI",
+   "creator": "Z.ai",
    "released": "2025-09-30",
    "intelligence": null,
    "coding": null,
@@ -6305,7 +6305,7 @@
   {
    "name": "GLM-4.7-Flash (Non-reasoning)",
    "slug": "glm-4-7-flash-non-reasoning",
-   "creator": "Z AI",
+   "creator": "Z.ai",
    "released": "2026-01-19",
    "intelligence": null,
    "coding": null,
@@ -6395,7 +6395,7 @@
   {
    "name": "GLM-5.3 (Low)",
    "slug": "glm-5-3-low",
-   "creator": "Z AI",
+   "creator": "Z.ai",
    "released": "2026-08-18",
    "intelligence": 23,
    "coding": null,
@@ -6465,7 +6465,7 @@
   {
    "name": "GLM-5.3 (Max)",
    "slug": "glm-5-3",
-   "creator": "Z AI",
+   "creator": "Z.ai",
    "released": "2026-08-18",
    "intelligence": 32,
    "coding": null,
@@ -6615,7 +6615,7 @@
   {
    "name": "GLM-4.6V (Reasoning)",
    "slug": "glm-4-6v-reasoning",
-   "creator": "Z AI",
+   "creator": "Z.ai",
    "released": "2025-12-08",
    "intelligence": null,
    "coding": null,
@@ -7285,7 +7285,7 @@
   {
    "name": "GLM-5.2 (Non-reasoning)",
    "slug": "glm-5-2-non-reasoning",
-   "creator": "Z AI",
+   "creator": "Z.ai",
    "released": "2026-06-16",
    "intelligence": null,
    "coding": null,
@@ -7575,7 +7575,7 @@
   {
    "name": "GLM-5 (Non-reasoning)",
    "slug": "glm-5-non-reasoning",
-   "creator": "Z AI",
+   "creator": "Z.ai",
    "released": "2026-02-11",
    "intelligence": null,
    "coding": null,
@@ -7605,7 +7605,7 @@
   {
    "name": "GLM-5.4 (High)",
    "slug": "glm-5-4-high",
-   "creator": "Z AI",
+   "creator": "Z.ai",
    "released": "2026-12-02",
    "intelligence": 36,
    "coding": null,
@@ -7765,7 +7765,7 @@
   {
    "name": "GLM-5.2 (Max)",
    "slug": "glm-5-2",
-   "creator": "Z AI",
+   "creator": "Z.ai",
    "released": "2026-06-16",
    "intelligence": null,
    "coding": null,
@@ -7825,7 +7825,7 @@
   {
    "name": "GLM-5.4 (Max)",
    "slug": "glm-5-4",
-   "creator": "Z AI",
+   "creator": "Z.ai",
    "released": "2026-12-02",
    "intelligence": 42,
    "coding": null,
