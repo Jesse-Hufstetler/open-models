@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-17T13:19:24.265Z",
+ "fetched": "2026-12-18T12:55:45.635Z",
  "source": "Artificial Analysis",
  "models": [
   {
@@ -1433,6 +1433,16 @@
    "tps": null
   },
   {
+   "name": "Kimi K3.1 Pro (High)",
+   "slug": "kimi-k3-1-pro-high",
+   "creator": "Kimi",
+   "released": "2026-10-23",
+   "intelligence": null,
+   "coding": null,
+   "agentic": null,
+   "tps": null
+  },
+  {
    "name": "Gemini 4 Neon (Medium)",
    "slug": "gemini-4-neon-medium",
    "creator": "Google",
@@ -2293,6 +2303,16 @@
    "tps": null
   },
   {
+   "name": "Mistral 5 Flash (Max)",
+   "slug": "mistral-5-0-flash",
+   "creator": "Mistral",
+   "released": "2026-12-17",
+   "intelligence": 40,
+   "coding": null,
+   "agentic": null,
+   "tps": null
+  },
+  {
    "name": "Solar Pro 2 (Non-reasoning)",
    "slug": "solar-pro-2",
    "creator": "Upstage",
@@ -2558,6 +2578,16 @@
    "creator": "LG AI Research",
    "released": "2026-04-09",
    "intelligence": null,
+   "coding": null,
+   "agentic": null,
+   "tps": null
+  },
+  {
+   "name": "Mistral 5 Nano (Max)",
+   "slug": "mistral-5-0-nano",
+   "creator": "Mistral",
+   "released": "2026-12-17",
+   "intelligence": 36,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -4368,6 +4398,16 @@
    "creator": "Korea Telecom",
    "released": "2026-11-29",
    "intelligence": 11,
+   "coding": null,
+   "agentic": null,
+   "tps": null
+  },
+  {
+   "name": "Inkling Interaction",
+   "slug": "inkling-interaction",
+   "creator": "Thinking Machines",
+   "released": "2026-12-17",
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -7283,6 +7323,16 @@
    "tps": null
   },
   {
+   "name": "DeepSeek V4.1 Flash 1214 (High)",
+   "slug": "deepseek-v4-1-flash-1214-high",
+   "creator": "DeepSeek",
+   "released": "2026-12-14",
+   "intelligence": 39,
+   "coding": null,
+   "agentic": null,
+   "tps": null
+  },
+  {
    "name": "GLM-5.2 (Non-reasoning)",
    "slug": "glm-5-2-non-reasoning",
    "creator": "Z.ai",
@@ -7948,56 +7998,6 @@
    "creator": "OpenAI",
    "released": "2026-11-17",
    "intelligence": 60,
-   "coding": null,
-   "agentic": null,
-   "tps": null
-  },
-  {
-   "name": "Gemma 4 12B (Reasoning)",
-   "slug": "gemma-4-12b",
-   "creator": "Google",
-   "released": "2026-06-03",
-   "intelligence": 3,
-   "coding": null,
-   "agentic": null,
-   "tps": null
-  },
-  {
-   "name": "Qwen4 Max",
-   "slug": "qwen4-max",
-   "creator": "Alibaba",
-   "released": "2026-11-16",
-   "intelligence": 43,
-   "coding": null,
-   "agentic": null,
-   "tps": null
-  },
-  {
-   "name": "Muse Wonder (Max)",
-   "slug": "muse-wonder",
-   "creator": "Meta",
-   "released": "2026-10-12",
-   "intelligence": 44,
-   "coding": null,
-   "agentic": null,
-   "tps": null
-  },
-  {
-   "name": "Claude Opus 5 (Medium)",
-   "slug": "claude-opus-5-medium",
-   "creator": "Anthropic",
-   "released": "2026-07-24",
-   "intelligence": null,
-   "coding": null,
-   "agentic": null,
-   "tps": null
-  },
-  {
-   "name": "Grok 3 mini Reasoning (High)",
-   "slug": "grok-3-mini-reasoning",
-   "creator": "SpaceXAI",
-   "released": "2025-02-19",
-   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
