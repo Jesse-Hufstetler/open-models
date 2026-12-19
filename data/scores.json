@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-18T12:55:45.635Z",
+ "fetched": "2026-12-19T12:24:06.994Z",
  "source": "Artificial Analysis",
  "models": [
   {
@@ -57,7 +57,7 @@
    "slug": "minimax-m4",
    "creator": "MiniMax",
    "released": "2026-12-03",
-   "intelligence": 47,
+   "intelligence": 43,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -167,7 +167,7 @@
    "slug": "claude-sonnet-5-5-medium",
    "creator": "Anthropic",
    "released": "2026-09-28",
-   "intelligence": 31,
+   "intelligence": 28,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -247,7 +247,7 @@
    "slug": "claude-fable-5-1-low",
    "creator": "Anthropic",
    "released": "2026-09-01",
-   "intelligence": 39,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -317,7 +317,7 @@
    "slug": "apodex-1-1",
    "creator": "Apodex",
    "released": "2026-08-30",
-   "intelligence": 14,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -337,7 +337,7 @@
    "slug": "gpt-6-1-sol-xhigh",
    "creator": "OpenAI",
    "released": "2026-09-29",
-   "intelligence": 52,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -357,7 +357,7 @@
    "slug": "gemini-3-5-flash-lite",
    "creator": "Google",
    "released": "2026-07-21",
-   "intelligence": 12,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -367,7 +367,7 @@
    "slug": "step-5-preview",
    "creator": "StepFun",
    "released": "2026-09-18",
-   "intelligence": 29,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -407,7 +407,7 @@
    "slug": "gemini-4-neon-low",
    "creator": "Google",
    "released": "2026-11-18",
-   "intelligence": 44,
+   "intelligence": 39,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -467,7 +467,7 @@
    "slug": "claude-fable-5-2-medium",
    "creator": "Anthropic",
    "released": "2026-11-09",
-   "intelligence": 56,
+   "intelligence": 54,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -477,7 +477,7 @@
    "slug": "ernie-5-5-flash",
    "creator": "Baidu",
    "released": "2026-11-23",
-   "intelligence": 31,
+   "intelligence": 29,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -487,7 +487,7 @@
    "slug": "gpt-6-3-astra-low",
    "creator": "OpenAI",
    "released": "2026-12-11",
-   "intelligence": 43,
+   "intelligence": 39,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -497,7 +497,7 @@
    "slug": "gpt-6-1-terra-non-reasoning",
    "creator": "OpenAI",
    "released": "2026-10-26",
-   "intelligence": 30,
+   "intelligence": 28,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -507,7 +507,7 @@
    "slug": "gemini-4-carbon-medium",
    "creator": "Google",
    "released": "2026-10-28",
-   "intelligence": 58,
+   "intelligence": 53,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -527,7 +527,7 @@
    "slug": "inkling",
    "creator": "Thinking Machines",
    "released": "2026-07-15",
-   "intelligence": 13,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -627,7 +627,7 @@
    "slug": "k2-horizon-7b",
    "creator": "Institute of Foundation Models",
    "released": "2026-09-03",
-   "intelligence": 11,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -637,7 +637,7 @@
    "slug": "mimo-v2-6-flash",
    "creator": "Xiaomi",
    "released": "2026-09-21",
-   "intelligence": 27,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -737,7 +737,7 @@
    "slug": "solar-pro4",
    "creator": "Upstage",
    "released": "2026-08-06",
-   "intelligence": 14,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -787,7 +787,7 @@
    "slug": "step-5",
    "creator": "StepFun",
    "released": "2026-11-30",
-   "intelligence": 40,
+   "intelligence": 36,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -797,7 +797,7 @@
    "slug": "quasar-1-2-358b",
    "creator": "Multiverse Computing",
    "released": "2026-10-07",
-   "intelligence": 23,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -817,7 +817,7 @@
    "slug": "k-exaone-2-0",
    "creator": "LG AI Research",
    "released": "2026-08-12",
-   "intelligence": 8,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -837,7 +837,7 @@
    "slug": "glm-5-3-flash",
    "creator": "Z.ai",
    "released": "2026-08-26",
-   "intelligence": 28,
+   "intelligence": 26,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -847,7 +847,7 @@
    "slug": "gpt-6-luna-xhigh",
    "creator": "OpenAI",
    "released": "2026-09-22",
-   "intelligence": 23,
+   "intelligence": 21,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -867,7 +867,7 @@
    "slug": "qwen4-35b-a3b-high",
    "creator": "Alibaba",
    "released": "2026-12-04",
-   "intelligence": 23,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -907,7 +907,7 @@
    "slug": "gpt-6-3-astra",
    "creator": "OpenAI",
    "released": "2026-12-11",
-   "intelligence": 64,
+   "intelligence": 61,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -1007,7 +1007,7 @@
    "slug": "gpt-6-astra-xhigh",
    "creator": "OpenAI",
    "released": "2026-09-03",
-   "intelligence": 55,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -1047,7 +1047,7 @@
    "slug": "claude-haiku-5-5-high",
    "creator": "Anthropic",
    "released": "2026-10-07",
-   "intelligence": 30,
+   "intelligence": 26,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -1057,7 +1057,7 @@
    "slug": "grok-4-7-low",
    "creator": "SpaceXAI",
    "released": "2026-09-21",
-   "intelligence": 31,
+   "intelligence": 28,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -1207,7 +1207,7 @@
    "slug": "mimo-v2-6-pro",
    "creator": "Xiaomi",
    "released": "2026-09-21",
-   "intelligence": 30,
+   "intelligence": 27,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -1217,7 +1217,7 @@
    "slug": "gpt-6-3-astra-xhigh",
    "creator": "OpenAI",
    "released": "2026-12-11",
-   "intelligence": 62,
+   "intelligence": 59,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -1247,7 +1247,7 @@
    "slug": "claude-sonnet-5-5-high",
    "creator": "Anthropic",
    "released": "2026-09-28",
-   "intelligence": 41,
+   "intelligence": 38,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -1297,7 +1297,7 @@
    "slug": "grok-4-7-high",
    "creator": "SpaceXAI",
    "released": "2026-09-21",
-   "intelligence": 35,
+   "intelligence": 33,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -1317,7 +1317,7 @@
    "slug": "minimax-m3",
    "creator": "MiniMax",
    "released": "2026-06-01",
-   "intelligence": 19,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -1327,7 +1327,7 @@
    "slug": "mistral-large-4-medium",
    "creator": "Mistral",
    "released": "2026-10-29",
-   "intelligence": 23,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -1337,7 +1337,7 @@
    "slug": "gpt-6-2-sol-xhigh",
    "creator": "OpenAI",
    "released": "2026-11-17",
-   "intelligence": 56,
+   "intelligence": 52,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -1377,7 +1377,7 @@
    "slug": "nemotron-3-5-lightning",
    "creator": "NVIDIA",
    "released": "2026-08-11",
-   "intelligence": 6,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -1387,7 +1387,7 @@
    "slug": "glm-5-4-low",
    "creator": "Z.ai",
    "released": "2026-12-02",
-   "intelligence": 31,
+   "intelligence": 27,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -1427,7 +1427,7 @@
    "slug": "lfm3-vl-2b",
    "creator": "Liquid AI",
    "released": "2026-10-27",
-   "intelligence": 2,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -1447,7 +1447,7 @@
    "slug": "gemini-4-neon-medium",
    "creator": "Google",
    "released": "2026-11-18",
-   "intelligence": 55,
+   "intelligence": 51,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -1518,6 +1518,16 @@
    "creator": "Alibaba",
    "released": "2026-03-02",
    "intelligence": null,
+   "coding": null,
+   "agentic": null,
+   "tps": null
+  },
+  {
+   "name": "Gemini Helium (High)",
+   "slug": "gemini-helium-high",
+   "creator": "Google",
+   "released": "2026-12-18",
+   "intelligence": 50,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -1597,7 +1607,7 @@
    "slug": "gpt-6-astra",
    "creator": "OpenAI",
    "released": "2026-09-03",
-   "intelligence": 57,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -1607,7 +1617,7 @@
    "slug": "claude-opus-5-5",
    "creator": "Anthropic",
    "released": "2026-09-22",
-   "intelligence": 59,
+   "intelligence": 55,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -1687,7 +1697,7 @@
    "slug": "k2-horizon-3-7b",
    "creator": "Institute of Foundation Models",
    "released": "2026-09-03",
-   "intelligence": 8,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -1767,7 +1777,7 @@
    "slug": "mistral-large-4-preview",
    "creator": "Mistral",
    "released": "2026-10-06",
-   "intelligence": 25,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -1797,7 +1807,7 @@
    "slug": "qwen3-8-27b-non-reasoning",
    "creator": "Alibaba",
    "released": "2026-08-14",
-   "intelligence": 10,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -1817,7 +1827,7 @@
    "slug": "muse-spark-open",
    "creator": "Meta",
    "released": "2026-10-15",
-   "intelligence": 25,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -1827,7 +1837,7 @@
    "slug": "gpt-6-luna-medium",
    "creator": "OpenAI",
    "released": "2026-09-22",
-   "intelligence": 18,
+   "intelligence": 16,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -1867,7 +1877,7 @@
    "slug": "muse-wonder-high",
    "creator": "Meta",
    "released": "2026-10-12",
-   "intelligence": 41,
+   "intelligence": 36,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -1927,7 +1937,7 @@
    "slug": "claude-fable-5-1-medium",
    "creator": "Anthropic",
    "released": "2026-09-01",
-   "intelligence": 43,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -1937,7 +1947,7 @@
    "slug": "gpt-6-1-sol-high",
    "creator": "OpenAI",
    "released": "2026-09-29",
-   "intelligence": 50,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -1967,7 +1977,7 @@
    "slug": "nex-n3-flash-preview",
    "creator": "Shanghai Innovation Institute",
    "released": "2026-12-11",
-   "intelligence": 30,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -2027,7 +2037,7 @@
    "slug": "claude-fable-5-1",
    "creator": "Anthropic",
    "released": "2026-09-01",
-   "intelligence": 49,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -2057,7 +2067,7 @@
    "slug": "minimax-m4-medium",
    "creator": "MiniMax",
    "released": "2026-12-03",
-   "intelligence": 41,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -2067,7 +2077,7 @@
    "slug": "gpt-6-3-astra-persistent",
    "creator": "OpenAI",
    "released": "2026-12-11",
-   "intelligence": 63,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -2077,7 +2087,7 @@
    "slug": "mistral-small-4",
    "creator": "Mistral",
    "released": "2026-03-16",
-   "intelligence": 4,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -2117,7 +2127,7 @@
    "slug": "qwen4-35b-a3b-low",
    "creator": "Alibaba",
    "released": "2026-12-04",
-   "intelligence": 23,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -2127,7 +2137,7 @@
    "slug": "claude-haiku-5-5-xhigh",
    "creator": "Anthropic",
    "released": "2026-10-07",
-   "intelligence": 35,
+   "intelligence": 31,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -2157,7 +2167,7 @@
    "slug": "gpt-5-6-luna",
    "creator": "OpenAI",
    "released": "2026-07-09",
-   "intelligence": 24,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -2167,7 +2177,7 @@
    "slug": "claude-haiku-5-5-low",
    "creator": "Anthropic",
    "released": "2026-10-07",
-   "intelligence": 19,
+   "intelligence": 17,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -2267,7 +2277,7 @@
    "slug": "claude-opus-5-5-low",
    "creator": "Anthropic",
    "released": "2026-09-22",
-   "intelligence": 35,
+   "intelligence": 32,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -2307,7 +2317,7 @@
    "slug": "mistral-5-0-flash",
    "creator": "Mistral",
    "released": "2026-12-17",
-   "intelligence": 40,
+   "intelligence": 37,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -2427,7 +2437,7 @@
    "slug": "gemini-4-argon-medium",
    "creator": "Google",
    "released": "2026-09-30",
-   "intelligence": 48,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -2448,6 +2458,16 @@
    "creator": "OpenAI",
    "released": "2026-03-05",
    "intelligence": null,
+   "coding": null,
+   "agentic": null,
+   "tps": null
+  },
+  {
+   "name": "Gemini Helium (Low)",
+   "slug": "gemini-helium-low",
+   "creator": "Google",
+   "released": "2026-12-18",
+   "intelligence": 25,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -2527,7 +2547,7 @@
    "slug": "nanbeige4-3-33b",
    "creator": "Nanbeige",
    "released": "2026-10-25",
-   "intelligence": 20,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -2587,7 +2607,7 @@
    "slug": "mistral-5-0-nano",
    "creator": "Mistral",
    "released": "2026-12-17",
-   "intelligence": 36,
+   "intelligence": 33,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -2617,7 +2637,7 @@
    "slug": "kimi-k3-low",
    "creator": "Kimi",
    "released": "2026-07-16",
-   "intelligence": 17,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -2697,7 +2717,7 @@
    "slug": "ling-3-1-flash",
    "creator": "InclusionAI",
    "released": "2026-10-22",
-   "intelligence": 30,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -2707,7 +2727,7 @@
    "slug": "k2-horizon-mova-36b-a4b",
    "creator": "Institute of Foundation Models",
    "released": "2026-09-03",
-   "intelligence": 14,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -2777,7 +2797,7 @@
    "slug": "deepseek-v4-1-flash-1017-non-reasoning",
    "creator": "DeepSeek",
    "released": "2026-10-17",
-   "intelligence": 19,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -2837,7 +2857,7 @@
    "slug": "gpt-6-2-astra-xhigh",
    "creator": "OpenAI",
    "released": "2026-11-17",
-   "intelligence": 62,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -2847,7 +2867,7 @@
    "slug": "claude-fable-5-2",
    "creator": "Anthropic",
    "released": "2026-11-09",
-   "intelligence": 65,
+   "intelligence": 62,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -2857,7 +2877,7 @@
    "slug": "grok-4-7",
    "creator": "SpaceXAI",
    "released": "2026-09-21",
-   "intelligence": 35,
+   "intelligence": 34,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -2877,7 +2897,7 @@
    "slug": "gemini-3-1-flash-lite-preview",
    "creator": "Google",
    "released": "2026-03-03",
-   "intelligence": 6,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -2987,7 +3007,7 @@
    "slug": "nvidia-nemotron-3-ultra-550b-a55b",
    "creator": "NVIDIA",
    "released": "2026-06-04",
-   "intelligence": 12,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -3037,7 +3057,7 @@
    "slug": "joyai-vl",
    "creator": "Joy Future Academy",
    "released": "2026-11-17",
-   "intelligence": 28,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -3257,7 +3277,7 @@
    "slug": "nanbeige4-3-3b",
    "creator": "Nanbeige",
    "released": "2026-12-10",
-   "intelligence": 15,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -3367,7 +3387,7 @@
    "slug": "qwen3-8-27b-medium",
    "creator": "Alibaba",
    "released": "2026-08-14",
-   "intelligence": 18,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -3377,7 +3397,7 @@
    "slug": "kimi-k3-1-pro",
    "creator": "Kimi",
    "released": "2026-10-23",
-   "intelligence": 47,
+   "intelligence": 43,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -3437,7 +3457,7 @@
    "slug": "reflection-beam",
    "creator": "Reflection",
    "released": "2026-10-16",
-   "intelligence": 18,
+   "intelligence": 15,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -3527,7 +3547,7 @@
    "slug": "minimax-m4-xhigh",
    "creator": "MiniMax",
    "released": "2026-12-03",
-   "intelligence": 42,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -3577,7 +3597,7 @@
    "slug": "gemma-4-26b-a4b",
    "creator": "Google",
    "released": "2026-04-02",
-   "intelligence": 4,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -3637,7 +3657,7 @@
    "slug": "gpt-6-luna",
    "creator": "OpenAI",
    "released": "2026-09-22",
-   "intelligence": 28,
+   "intelligence": 24,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -3737,7 +3757,7 @@
    "slug": "inkling-small",
    "creator": "Thinking Machines",
    "released": "2026-07-30",
-   "intelligence": 13,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -3797,7 +3817,7 @@
    "slug": "gemini-3-8-flash-medium",
    "creator": "Google",
    "released": "2026-09-02",
-   "intelligence": 30,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -3817,7 +3837,7 @@
    "slug": "gpt-6-2-astra",
    "creator": "OpenAI",
    "released": "2026-11-17",
-   "intelligence": 62,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -3837,7 +3857,7 @@
    "slug": "gpt-6-3-astra-high",
    "creator": "OpenAI",
    "released": "2026-12-11",
-   "intelligence": 61,
+   "intelligence": 58,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -3877,7 +3897,7 @@
    "slug": "ling-3-2-flash",
    "creator": "InclusionAI",
    "released": "2026-12-05",
-   "intelligence": 33,
+   "intelligence": 29,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -3897,7 +3917,7 @@
    "slug": "claude-fable-5-2-xhigh",
    "creator": "Anthropic",
    "released": "2026-11-09",
-   "intelligence": 62,
+   "intelligence": 59,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -3957,7 +3977,7 @@
    "slug": "muse-ember-1-1",
    "creator": "Meta",
    "released": "2026-12-08",
-   "intelligence": 41,
+   "intelligence": 37,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -4033,11 +4053,21 @@
    "tps": null
   },
   {
+   "name": "Muse Glimmer 1.5 (Xhigh)",
+   "slug": "muse-glimmer-1-5",
+   "creator": "Meta",
+   "released": "2026-12-18",
+   "intelligence": 31,
+   "coding": null,
+   "agentic": null,
+   "tps": null
+  },
+  {
    "name": "Muse Ember (Xhigh)",
    "slug": "muse-ember-xhigh",
    "creator": "Meta",
    "released": "2026-11-09",
-   "intelligence": 34,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -4097,7 +4127,7 @@
    "slug": "gemini-4-neon",
    "creator": "Google",
    "released": "2026-11-18",
-   "intelligence": 62,
+   "intelligence": 59,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -4117,7 +4147,7 @@
    "slug": "claude-haiku-5-5",
    "creator": "Anthropic",
    "released": "2026-10-07",
-   "intelligence": 37,
+   "intelligence": 34,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -4127,7 +4157,7 @@
    "slug": "gpt-6-luna-high",
    "creator": "OpenAI",
    "released": "2026-09-22",
-   "intelligence": 21,
+   "intelligence": 19,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -4157,7 +4187,7 @@
    "slug": "qwen3-8-27b-low",
    "creator": "Alibaba",
    "released": "2026-08-14",
-   "intelligence": 16,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -4227,7 +4257,7 @@
    "slug": "deepseek-v4-1-flash",
    "creator": "DeepSeek",
    "released": "2026-12-14",
-   "intelligence": 41,
+   "intelligence": 38,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -4277,7 +4307,7 @@
    "slug": "a-x-k2",
    "creator": "SK Telecom",
    "released": "2026-08-12",
-   "intelligence": 9,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -4327,7 +4357,7 @@
    "slug": "gpt-6-2-sol-medium",
    "creator": "OpenAI",
    "released": "2026-11-17",
-   "intelligence": 52,
+   "intelligence": 48,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -4347,7 +4377,7 @@
    "slug": "deepseek-v4-pro",
    "creator": "DeepSeek",
    "released": "2026-08-13",
-   "intelligence": 23,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -4397,7 +4427,7 @@
    "slug": "midm-k-3-0-pro",
    "creator": "Korea Telecom",
    "released": "2026-11-29",
-   "intelligence": 11,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -4487,7 +4517,7 @@
    "slug": "gemini-4-hydrogen-low",
    "creator": "Google",
    "released": "2026-11-12",
-   "intelligence": 27,
+   "intelligence": 22,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -4537,7 +4567,7 @@
    "slug": "gemini-3-8-flash",
    "creator": "Google",
    "released": "2026-09-02",
-   "intelligence": 31,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -4577,7 +4607,7 @@
    "slug": "gpt-6-3-astra-medium",
    "creator": "OpenAI",
    "released": "2026-12-11",
-   "intelligence": 57,
+   "intelligence": 54,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -4627,7 +4657,7 @@
    "slug": "gpt-6-2-astra-medium",
    "creator": "OpenAI",
    "released": "2026-11-17",
-   "intelligence": 57,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -4647,7 +4677,7 @@
    "slug": "minicpm5-15b-a2-5b",
    "creator": "OpenBMB",
    "released": "2026-12-03",
-   "intelligence": 11,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -4727,7 +4757,7 @@
    "slug": "k2-horizon-32b",
    "creator": "Institute of Foundation Models",
    "released": "2026-09-03",
-   "intelligence": 14,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -4737,7 +4767,7 @@
    "slug": "gemini-4-carbon",
    "creator": "Google",
    "released": "2026-10-28",
-   "intelligence": 60,
+   "intelligence": 55,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -4823,6 +4853,16 @@
    "tps": null
   },
   {
+   "name": "Gemini Helium (Medium)",
+   "slug": "gemini-helium-medium",
+   "creator": "Google",
+   "released": "2026-12-18",
+   "intelligence": 40,
+   "coding": null,
+   "agentic": null,
+   "tps": null
+  },
+  {
    "name": "GPT-6 Sol (Daybreak Blue, max)",
    "slug": "gpt-6-sol-daybreak-blue",
    "creator": "OpenAI",
@@ -4897,7 +4937,7 @@
    "slug": "claude-sonnet-5-5-xhigh",
    "creator": "Anthropic",
    "released": "2026-09-28",
-   "intelligence": 50,
+   "intelligence": 46,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -4947,7 +4987,7 @@
    "slug": "muse-spark-1-3",
    "creator": "Meta",
    "released": "2026-09-02",
-   "intelligence": 37,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -4967,7 +5007,7 @@
    "slug": "qwen3-8-flash-next",
    "creator": "Alibaba",
    "released": "2026-08-26",
-   "intelligence": 28,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -4977,7 +5017,7 @@
    "slug": "claude-fable-5-1-xhigh",
    "creator": "Anthropic",
    "released": "2026-09-01",
-   "intelligence": 50,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -4987,7 +5027,7 @@
    "slug": "gemini-4-neon-high",
    "creator": "Google",
    "released": "2026-11-18",
-   "intelligence": 60,
+   "intelligence": 57,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -5037,7 +5077,7 @@
    "slug": "claude-fable-5-1-high",
    "creator": "Anthropic",
    "released": "2026-09-01",
-   "intelligence": 47,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -5077,7 +5117,7 @@
    "slug": "k2-horizon-0-9b",
    "creator": "Institute of Foundation Models",
    "released": "2026-09-03",
-   "intelligence": 3,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -5097,7 +5137,7 @@
    "slug": "nvidia-nemotron-3-nano-4b",
    "creator": "NVIDIA",
    "released": "2026-03-16",
-   "intelligence": 2,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -5147,7 +5187,7 @@
    "slug": "gpt-6-2-sol",
    "creator": "OpenAI",
    "released": "2026-11-17",
-   "intelligence": 57,
+   "intelligence": 54,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -5187,7 +5227,7 @@
    "slug": "gpt-6-1-sol-medium",
    "creator": "OpenAI",
    "released": "2026-09-29",
-   "intelligence": 46,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -5217,7 +5257,7 @@
    "slug": "gpt-6-astra-low",
    "creator": "OpenAI",
    "released": "2026-09-03",
-   "intelligence": 43,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -5267,7 +5307,7 @@
    "slug": "claude-4-5-haiku-reasoning",
    "creator": "Anthropic",
    "released": "2025-10-15",
-   "intelligence": 7,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -5297,7 +5337,7 @@
    "slug": "tencent-hy4-flash",
    "creator": "Tencent",
    "released": "2026-11-16",
-   "intelligence": 24,
+   "intelligence": 22,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -5327,7 +5367,7 @@
    "slug": "gpt-6-2-sol-low",
    "creator": "OpenAI",
    "released": "2026-11-17",
-   "intelligence": 41,
+   "intelligence": 36,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -5358,6 +5398,16 @@
    "creator": "DeepSeek",
    "released": "2025-05-28",
    "intelligence": null,
+   "coding": null,
+   "agentic": null,
+   "tps": null
+  },
+  {
+   "name": "Gemini Helium (Minimal)",
+   "slug": "gemini-helium-minimal",
+   "creator": "Google",
+   "released": "2026-12-18",
+   "intelligence": 21,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -5567,7 +5617,7 @@
    "slug": "claude-haiku-5-5-medium",
    "creator": "Anthropic",
    "released": "2026-10-07",
-   "intelligence": 25,
+   "intelligence": 22,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -5597,7 +5647,7 @@
    "slug": "qwen3-8-27b",
    "creator": "Alibaba",
    "released": "2026-08-14",
-   "intelligence": 20,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -5637,7 +5687,7 @@
    "slug": "gpt-6-1-terra",
    "creator": "OpenAI",
    "released": "2026-10-26",
-   "intelligence": 51,
+   "intelligence": 47,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -5647,7 +5697,7 @@
    "slug": "qwen3-8-max",
    "creator": "Alibaba",
    "released": "2026-09-02",
-   "intelligence": 34,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -5667,7 +5717,7 @@
    "slug": "claude-sonnet-5-5",
    "creator": "Anthropic",
    "released": "2026-09-28",
-   "intelligence": 55,
+   "intelligence": 52,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -5707,7 +5757,7 @@
    "slug": "gpt-6-1-sol",
    "creator": "OpenAI",
    "released": "2026-09-29",
-   "intelligence": 55,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -5717,7 +5767,7 @@
    "slug": "jt-4-1-flash-236b-a21b",
    "creator": "China Mobile",
    "released": "2026-11-11",
-   "intelligence": 19,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -5787,7 +5837,7 @@
    "slug": "gemini-4-carbon-low",
    "creator": "Google",
    "released": "2026-10-28",
-   "intelligence": 54,
+   "intelligence": 50,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -5797,7 +5847,7 @@
    "slug": "minimax-m4-high",
    "creator": "MiniMax",
    "released": "2026-12-03",
-   "intelligence": 40,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -5907,7 +5957,7 @@
    "slug": "claude-opus-5",
    "creator": "Anthropic",
    "released": "2026-07-24",
-   "intelligence": 44,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -5967,7 +6017,7 @@
    "slug": "inkling-high",
    "creator": "Thinking Machines",
    "released": "2026-07-15",
-   "intelligence": 11,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -5977,7 +6027,7 @@
    "slug": "k2-horizon-375b-a23b",
    "creator": "Institute of Foundation Models",
    "released": "2026-09-03",
-   "intelligence": 18,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -5987,7 +6037,7 @@
    "slug": "claude-sonnet-5-5-low",
    "creator": "Anthropic",
    "released": "2026-09-28",
-   "intelligence": 26,
+   "intelligence": 23,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -6047,7 +6097,7 @@
    "slug": "gpt-5-6-terra",
    "creator": "OpenAI",
    "released": "2026-07-09",
-   "intelligence": 32,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -6107,7 +6157,7 @@
    "slug": "gpt-6-luna-low",
    "creator": "OpenAI",
    "released": "2026-09-22",
-   "intelligence": 10,
+   "intelligence": 9,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -6187,7 +6237,7 @@
    "slug": "deepseek-v4-1-flash-1017-high",
    "creator": "DeepSeek",
    "released": "2026-10-17",
-   "intelligence": 29,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -6227,7 +6277,7 @@
    "slug": "gpt-6-1-terra-medium",
    "creator": "OpenAI",
    "released": "2026-10-26",
-   "intelligence": 38,
+   "intelligence": 34,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -6247,7 +6297,7 @@
    "slug": "gpt-6-sol",
    "creator": "OpenAI",
    "released": "2026-09-22",
-   "intelligence": 44,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -6257,7 +6307,7 @@
    "slug": "solar-mini-4-5",
    "creator": "Upstage",
    "released": "2026-12-08",
-   "intelligence": 24,
+   "intelligence": 23,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -6317,7 +6367,7 @@
    "slug": "lfm3-1-7b",
    "creator": "Liquid AI",
    "released": "2026-10-27",
-   "intelligence": 6,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -6387,7 +6437,7 @@
    "slug": "gpt-6-1-terra-low",
    "creator": "OpenAI",
    "released": "2026-10-26",
-   "intelligence": 29,
+   "intelligence": 25,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -6437,7 +6487,7 @@
    "slug": "glm-5-3-low",
    "creator": "Z.ai",
    "released": "2026-08-18",
-   "intelligence": 23,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -6467,7 +6517,7 @@
    "slug": "gpt-6-2-astra-low",
    "creator": "OpenAI",
    "released": "2026-11-17",
-   "intelligence": 46,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -6487,7 +6537,7 @@
    "slug": "gemma-4-31b",
    "creator": "Google",
    "released": "2026-04-02",
-   "intelligence": 4,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -6507,7 +6557,7 @@
    "slug": "glm-5-3",
    "creator": "Z.ai",
    "released": "2026-08-18",
-   "intelligence": 32,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -6517,7 +6567,7 @@
    "slug": "gpt-6-2-sol-high",
    "creator": "OpenAI",
    "released": "2026-11-17",
-   "intelligence": 55,
+   "intelligence": 51,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -6567,7 +6617,7 @@
    "slug": "claude-fable-5-2-low",
    "creator": "Anthropic",
    "released": "2026-11-09",
-   "intelligence": 54,
+   "intelligence": 51,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -6637,7 +6687,7 @@
    "slug": "amazon-ergo",
    "creator": "Amazon",
    "released": "2026-12-01",
-   "intelligence": 38,
+   "intelligence": 35,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -6647,7 +6697,7 @@
    "slug": "tencent-hy4",
    "creator": "Tencent",
    "released": "2026-11-03",
-   "intelligence": 35,
+   "intelligence": 32,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -6687,7 +6737,7 @@
    "slug": "gemini-4-argon",
    "creator": "Google",
    "released": "2026-09-30",
-   "intelligence": 51,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -6727,7 +6777,7 @@
    "slug": "minimax-m3-1-flash",
    "creator": "MiniMax",
    "released": "2026-10-19",
-   "intelligence": 29,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -6747,7 +6797,7 @@
    "slug": "agnes-2-5-pro-theta",
    "creator": "Sapiens AI",
    "released": "2026-11-07",
-   "intelligence": 24,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -6757,7 +6807,7 @@
    "slug": "deepseek-v4-pro-non-reasoning",
    "creator": "DeepSeek",
    "released": "2026-08-13",
-   "intelligence": 13,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -6827,7 +6877,7 @@
    "slug": "grok-4-6-xhigh",
    "creator": "SpaceXAI",
    "released": "2026-08-12",
-   "intelligence": 31,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -6847,7 +6897,7 @@
    "slug": "gemma-4-e4b",
    "creator": "Google",
    "released": "2026-04-03",
-   "intelligence": 5,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -6917,7 +6967,7 @@
    "slug": "inkling-2-mini",
    "creator": "Thinking Machines",
    "released": "2026-11-20",
-   "intelligence": 20,
+   "intelligence": 19,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -6937,7 +6987,7 @@
    "slug": "gemini-4-hydrogen",
    "creator": "Google",
    "released": "2026-11-12",
-   "intelligence": 54,
+   "intelligence": 50,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -6947,7 +6997,7 @@
    "slug": "gemini-4-hydrogen-high",
    "creator": "Google",
    "released": "2026-11-12",
-   "intelligence": 51,
+   "intelligence": 47,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -6997,7 +7047,7 @@
    "slug": "muse-ember",
    "creator": "Meta",
    "released": "2026-11-09",
-   "intelligence": 36,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -7017,7 +7067,7 @@
    "slug": "mistral-medium-3-5",
    "creator": "Mistral",
    "released": "2026-04-29",
-   "intelligence": 5,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -7047,7 +7097,7 @@
    "slug": "qwen4-35b-a3b",
    "creator": "Alibaba",
    "released": "2026-12-04",
-   "intelligence": 25,
+   "intelligence": 24,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -7107,7 +7157,7 @@
    "slug": "claude-opus-5-5-xhigh",
    "creator": "Anthropic",
    "released": "2026-09-22",
-   "intelligence": 58,
+   "intelligence": 54,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -7167,7 +7217,7 @@
    "slug": "gpt-6-astra-high",
    "creator": "OpenAI",
    "released": "2026-09-03",
-   "intelligence": 55,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -7217,7 +7267,7 @@
    "slug": "nemotron-3-5-super-vl",
    "creator": "NVIDIA",
    "released": "2026-10-15",
-   "intelligence": 14,
+   "intelligence": 13,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -7237,7 +7287,7 @@
    "slug": "inkling-2-small",
    "creator": "Thinking Machines",
    "released": "2026-11-05",
-   "intelligence": 31,
+   "intelligence": 28,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -7317,7 +7367,7 @@
    "slug": "gpt-6-1-sol-low",
    "creator": "OpenAI",
    "released": "2026-09-29",
-   "intelligence": 35,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -7327,7 +7377,7 @@
    "slug": "deepseek-v4-1-flash-1214-high",
    "creator": "DeepSeek",
    "released": "2026-12-14",
-   "intelligence": 39,
+   "intelligence": 36,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -7357,7 +7407,7 @@
    "slug": "gpt-6-1-terra-xhigh",
    "creator": "OpenAI",
    "released": "2026-10-26",
-   "intelligence": 45,
+   "intelligence": 41,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -7377,7 +7427,7 @@
    "slug": "deepseek-v4-pro-high",
    "creator": "DeepSeek",
    "released": "2026-08-13",
-   "intelligence": 21,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -7387,7 +7437,7 @@
    "slug": "gpt-6-astra-medium",
    "creator": "OpenAI",
    "released": "2026-09-03",
-   "intelligence": 52,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -7407,7 +7457,7 @@
    "slug": "muse-wonder-full",
    "creator": "Meta",
    "released": "2026-10-12",
-   "intelligence": 50,
+   "intelligence": 46,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -7423,11 +7473,21 @@
    "tps": null
   },
   {
+   "name": "Gemini Helium (Xhigh)",
+   "slug": "gemini-helium",
+   "creator": "Google",
+   "released": "2026-12-18",
+   "intelligence": 55,
+   "coding": null,
+   "agentic": null,
+   "tps": null
+  },
+  {
    "name": "GPT-6.1 Terra (High)",
    "slug": "gpt-6-1-terra-high",
    "creator": "OpenAI",
    "released": "2026-10-26",
-   "intelligence": 43,
+   "intelligence": 38,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -7437,7 +7497,7 @@
    "slug": "mistral-large-4",
    "creator": "Mistral",
    "released": "2026-10-29",
-   "intelligence": 26,
+   "intelligence": 24,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -7457,7 +7517,7 @@
    "slug": "claude-opus-5-5-medium",
    "creator": "Anthropic",
    "released": "2026-09-22",
-   "intelligence": 48,
+   "intelligence": 45,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -7507,7 +7567,7 @@
    "slug": "reflection-beam-2-0-pre-rl-checkpoint",
    "creator": "Reflection",
    "released": "2026-12-11",
-   "intelligence": 31,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -7587,7 +7647,7 @@
    "slug": "gpt-oss-120b",
    "creator": "OpenAI",
    "released": "2025-08-05",
-   "intelligence": 4,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -7597,7 +7657,7 @@
    "slug": "gemini-4-hydrogen-medium",
    "creator": "Google",
    "released": "2026-11-12",
-   "intelligence": 41,
+   "intelligence": 36,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -7607,7 +7667,7 @@
    "slug": "minimax-m4-low",
    "creator": "MiniMax",
    "released": "2026-12-03",
-   "intelligence": 40,
+   "intelligence": 37,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -7617,7 +7677,7 @@
    "slug": "deepseek-v4-1-flash-1017",
    "creator": "DeepSeek",
    "released": "2026-10-17",
-   "intelligence": 32,
+   "intelligence": 31,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -7647,7 +7707,7 @@
    "slug": "ling-3-2-air",
    "creator": "InclusionAI",
    "released": "2026-11-23",
-   "intelligence": 23,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -7657,7 +7717,7 @@
    "slug": "glm-5-4-high",
    "creator": "Z.ai",
    "released": "2026-12-02",
-   "intelligence": 36,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -7687,7 +7747,7 @@
    "slug": "claude-opus-5-5-high",
    "creator": "Anthropic",
    "released": "2026-09-22",
-   "intelligence": 52,
+   "intelligence": 48,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -7747,7 +7807,7 @@
    "slug": "inkling-small-high",
    "creator": "Thinking Machines",
    "released": "2026-07-30",
-   "intelligence": 10,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -7777,7 +7837,7 @@
    "slug": "gemini-3-8-flash-low",
    "creator": "Google",
    "released": "2026-09-02",
-   "intelligence": 22,
+   "intelligence": null,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -7877,7 +7937,7 @@
    "slug": "glm-5-4",
    "creator": "Z.ai",
    "released": "2026-12-02",
-   "intelligence": 42,
+   "intelligence": 37,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -7938,66 +7998,6 @@
    "creator": "OpenAI",
    "released": "2025-11-13",
    "intelligence": null,
-   "coding": null,
-   "agentic": null,
-   "tps": null
-  },
-  {
-   "name": "Claude Fable 5.2 (High, Default Fallback)",
-   "slug": "claude-fable-5-2-high",
-   "creator": "Anthropic",
-   "released": "2026-11-09",
-   "intelligence": 62,
-   "coding": null,
-   "agentic": null,
-   "tps": null
-  },
-  {
-   "name": "Gemini 2.0 Flash (experimental)",
-   "slug": "gemini-2-0-flash-experimental",
-   "creator": "Google",
-   "released": "2024-12-11",
-   "intelligence": null,
-   "coding": null,
-   "agentic": null,
-   "tps": null
-  },
-  {
-   "name": "Llama 65B",
-   "slug": "llama-65b",
-   "creator": "Meta",
-   "released": "2023-02-24",
-   "intelligence": null,
-   "coding": null,
-   "agentic": null,
-   "tps": null
-  },
-  {
-   "name": "Grok 4.3 (Low)",
-   "slug": "grok-4-3-low",
-   "creator": "SpaceXAI",
-   "released": "2026-04-30",
-   "intelligence": null,
-   "coding": null,
-   "agentic": null,
-   "tps": null
-  },
-  {
-   "name": "DeepSeek V4 Flash 0731 (Max)",
-   "slug": "deepseek-v4-flash",
-   "creator": "DeepSeek",
-   "released": "2026-07-31",
-   "intelligence": null,
-   "coding": null,
-   "agentic": null,
-   "tps": null
-  },
-  {
-   "name": "GPT-6.2 Astra (High)",
-   "slug": "gpt-6-2-astra-high",
-   "creator": "OpenAI",
-   "released": "2026-11-17",
-   "intelligence": 60,
    "coding": null,
    "agentic": null,
    "tps": null
