@@ -8,10 +8,11 @@
  },
  {
   "org": "Baichuan",
-  "count": 2,
+  "count": 3,
   "examples": [
    "Baichuan2-13B",
-   "Baichuan 2-7B"
+   "Baichuan 2-7B",
+   "Baichuan1-7B"
   ]
  },
  {

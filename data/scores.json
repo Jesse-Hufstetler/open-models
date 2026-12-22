@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-21T15:39:17.574Z",
+ "fetched": "2026-12-22T14:14:02.009Z",
  "source": "Artificial Analysis",
  "models": [
   {
@@ -48,6 +48,16 @@
    "creator": "OpenAI",
    "released": "2026-09-22",
    "intelligence": null,
+   "coding": null,
+   "agentic": null,
+   "tps": null
+  },
+  {
+   "name": "Muse Ember 1.1 (High)",
+   "slug": "muse-ember-1-1-high",
+   "creator": "Meta",
+   "released": "2026-12-08",
+   "intelligence": 34,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -763,6 +773,16 @@
    "tps": null
   },
   {
+   "name": "Claude Sonnet 5.6 (Low, Default Fallback)",
+   "slug": "claude-sonnet-5-6-low",
+   "creator": "Anthropic",
+   "released": "2026-12-21",
+   "intelligence": 46,
+   "coding": null,
+   "agentic": null,
+   "tps": null
+  },
+  {
    "name": "o3",
    "slug": "o3",
    "creator": "OpenAI",
@@ -968,6 +988,16 @@
    "creator": "Cohere",
    "released": "2026-06-09",
    "intelligence": 3,
+   "coding": null,
+   "agentic": null,
+   "tps": null
+  },
+  {
+   "name": "Claude Opus 5.6 (Medium, Default Fallback)",
+   "slug": "claude-opus-5-6-medium",
+   "creator": "Anthropic",
+   "released": "2026-12-21",
+   "intelligence": 59,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -1733,6 +1763,16 @@
    "tps": null
   },
   {
+   "name": "Claude Sonnet 5.6 (Max, Default Fallback)",
+   "slug": "claude-sonnet-5-6",
+   "creator": "Anthropic",
+   "released": "2026-12-21",
+   "intelligence": 59,
+   "coding": null,
+   "agentic": null,
+   "tps": null
+  },
+  {
    "name": "HyperNova 60B 2605 (High, Based on gpt-oss-120b)",
    "slug": "hypernova-60b",
    "creator": "Multiverse Computing",
@@ -2423,6 +2463,16 @@
    "tps": null
   },
   {
+   "name": "Claude Sonnet 5.6 (Xhigh, Default Fallback)",
+   "slug": "claude-sonnet-5-6-xhigh",
+   "creator": "Anthropic",
+   "released": "2026-12-21",
+   "intelligence": 57,
+   "coding": null,
+   "agentic": null,
+   "tps": null
+  },
+  {
    "name": "GPT-5 (High)",
    "slug": "gpt-5",
    "creator": "OpenAI",
@@ -2568,6 +2618,16 @@
    "creator": "OpenAI",
    "released": "2025-11-13",
    "intelligence": null,
+   "coding": null,
+   "agentic": null,
+   "tps": null
+  },
+  {
+   "name": "Claude Sonnet 5.6 (High, Default Fallback)",
+   "slug": "claude-sonnet-5-6-high",
+   "creator": "Anthropic",
+   "released": "2026-12-21",
+   "intelligence": 54,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -2773,6 +2833,16 @@
    "tps": null
   },
   {
+   "name": "Claude Opus 5.6 (Xhigh, Default Fallback)",
+   "slug": "claude-opus-5-6-xhigh",
+   "creator": "Anthropic",
+   "released": "2026-12-21",
+   "intelligence": 62,
+   "coding": null,
+   "agentic": null,
+   "tps": null
+  },
+  {
    "name": "Granite 4.0 350M",
    "slug": "granite-4-0-350m",
    "creator": "IBM",
@@ -2817,6 +2887,16 @@
    "slug": "gpt-4o-chatgpt-03-25",
    "creator": "OpenAI",
    "released": "2025-03-27",
+   "intelligence": null,
+   "coding": null,
+   "agentic": null,
+   "tps": null
+  },
+  {
+   "name": "GPT-6.3 Astra (Max, Default System Prompt)",
+   "slug": "gpt-6-3-astra-default-system-prompt",
+   "creator": "OpenAI",
+   "released": "2026-12-11",
    "intelligence": null,
    "coding": null,
    "agentic": null,
@@ -3393,7 +3473,7 @@
    "tps": null
   },
   {
-   "name": "Kimi K3.1 Pro",
+   "name": "Kimi K3.1 Pro (Max)",
    "slug": "kimi-k3-1-pro",
    "creator": "Kimi",
    "released": "2026-10-23",
@@ -3808,6 +3888,16 @@
    "creator": "DeepSeek",
    "released": "2026-09-10",
    "intelligence": null,
+   "coding": null,
+   "agentic": null,
+   "tps": null
+  },
+  {
+   "name": "SubQ Savant 1.5",
+   "slug": "subq-savant-1-5",
+   "creator": "Subquadratic",
+   "released": "2026-12-21",
+   "intelligence": 37,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -4683,6 +4773,16 @@
    "tps": null
   },
   {
+   "name": "Claude Opus 5.6 (High, Default Fallback)",
+   "slug": "claude-opus-5-6-high",
+   "creator": "Anthropic",
+   "released": "2026-12-21",
+   "intelligence": 61,
+   "coding": null,
+   "agentic": null,
+   "tps": null
+  },
+  {
    "name": "Gemini 1.0 Pro",
    "slug": "gemini-1-0-pro",
    "creator": "Google",
@@ -5043,6 +5143,16 @@
    "tps": null
   },
   {
+   "name": "Kimi K3.2 Flash",
+   "slug": "kimi-k3-2-flash",
+   "creator": "Kimi",
+   "released": "2026-12-21",
+   "intelligence": 43,
+   "coding": null,
+   "agentic": null,
+   "tps": null
+  },
+  {
    "name": "MiniMax M1 80k",
    "slug": "minimax-m1-80k",
    "creator": "MiniMax",
@@ -5203,6 +5313,16 @@
    "tps": null
   },
   {
+   "name": "Claude Opus 5.6 (Max, Default Fallback)",
+   "slug": "claude-opus-5-6",
+   "creator": "Anthropic",
+   "released": "2026-12-21",
+   "intelligence": 65,
+   "coding": null,
+   "agentic": null,
+   "tps": null
+  },
+  {
    "name": "Ring-1T",
    "slug": "ring-1t",
    "creator": "InclusionAI",
@@ -5258,6 +5378,16 @@
    "creator": "OpenAI",
    "released": "2026-09-03",
    "intelligence": null,
+   "coding": null,
+   "agentic": null,
+   "tps": null
+  },
+  {
+   "name": "Claude Opus 5.6 (Low, Default Fallback)",
+   "slug": "claude-opus-5-6-low",
+   "creator": "Anthropic",
+   "released": "2026-12-21",
+   "intelligence": 59,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -5998,6 +6128,16 @@
    "creator": "Kimi",
    "released": "2026-01-27",
    "intelligence": null,
+   "coding": null,
+   "agentic": null,
+   "tps": null
+  },
+  {
+   "name": "Claude Sonnet 5.6 (Medium, Default Fallback)",
+   "slug": "claude-sonnet-5-6-medium",
+   "creator": "Anthropic",
+   "released": "2026-12-21",
+   "intelligence": 49,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -7633,6 +7773,16 @@
    "tps": null
   },
   {
+   "name": "Muse Ember 1.1 (Xhigh)",
+   "slug": "muse-ember-1-1-xhigh",
+   "creator": "Meta",
+   "released": "2026-12-08",
+   "intelligence": 35,
+   "coding": null,
+   "agentic": null,
+   "tps": null
+  },
+  {
    "name": "Claude Sonnet 5 (Medium)",
    "slug": "claude-sonnet-5-medium",
    "creator": "Anthropic",
@@ -7847,156 +7997,6 @@
    "slug": "tulu3-405b",
    "creator": "Allen Institute for AI",
    "released": "2025-01-30",
-   "intelligence": null,
-   "coding": null,
-   "agentic": null,
-   "tps": null
-  },
-  {
-   "name": "MiniMax-M2",
-   "slug": "minimax-m2",
-   "creator": "MiniMax",
-   "released": "2025-10-26",
-   "intelligence": null,
-   "coding": null,
-   "agentic": null,
-   "tps": null
-  },
-  {
-   "name": "Jamba Reasoning 3B",
-   "slug": "jamba-reasoning-3b",
-   "creator": "AI21 Labs",
-   "released": "2025-10-08",
-   "intelligence": null,
-   "coding": null,
-   "agentic": null,
-   "tps": null
-  },
-  {
-   "name": "GLM-5.2 (Max)",
-   "slug": "glm-5-2",
-   "creator": "Z.ai",
-   "released": "2026-06-16",
-   "intelligence": null,
-   "coding": null,
-   "agentic": null,
-   "tps": null
-  },
-  {
-   "name": "Kimi K3 (Max)",
-   "slug": "kimi-k3",
-   "creator": "Kimi",
-   "released": "2026-07-16",
-   "intelligence": null,
-   "coding": null,
-   "agentic": null,
-   "tps": null
-  },
-  {
-   "name": "OLMo 2 7B",
-   "slug": "olmo-2-7b",
-   "creator": "Allen Institute for AI",
-   "released": "2024-11-26",
-   "intelligence": null,
-   "coding": null,
-   "agentic": null,
-   "tps": null
-  },
-  {
-   "name": "Qwen3 VL 4B (Reasoning)",
-   "slug": "qwen3-vl-4b-reasoning",
-   "creator": "Alibaba",
-   "released": "2025-10-14",
-   "intelligence": null,
-   "coding": null,
-   "agentic": null,
-   "tps": null
-  },
-  {
-   "name": "Quasar 438B (Max, Based on GLM-5.2)",
-   "slug": "quasar-438b",
-   "creator": "Multiverse Computing",
-   "released": "2026-08-10",
-   "intelligence": null,
-   "coding": null,
-   "agentic": null,
-   "tps": null
-  },
-  {
-   "name": "KAT-Coder-Pro V1",
-   "slug": "kat-coder-pro-v1",
-   "creator": "KwaiKAT",
-   "released": "2025-11-11",
-   "intelligence": null,
-   "coding": null,
-   "agentic": null,
-   "tps": null
-  },
-  {
-   "name": "GLM-5.4 (Max)",
-   "slug": "glm-5-4",
-   "creator": "Z.ai",
-   "released": "2026-12-02",
-   "intelligence": 37,
-   "coding": null,
-   "agentic": null,
-   "tps": null
-  },
-  {
-   "name": "DeepSeek V3.1 (Non-reasoning)",
-   "slug": "deepseek-v3-1",
-   "creator": "DeepSeek",
-   "released": "2025-08-21",
-   "intelligence": null,
-   "coding": null,
-   "agentic": null,
-   "tps": null
-  },
-  {
-   "name": "LFM2 24B A2B",
-   "slug": "lfm2-24b-a2b",
-   "creator": "Liquid AI",
-   "released": "2026-02-25",
-   "intelligence": null,
-   "coding": null,
-   "agentic": null,
-   "tps": null
-  },
-  {
-   "name": "Nova 2.0 Lite (Medium)",
-   "slug": "nova-2-0-lite-reasoning-medium",
-   "creator": "Amazon",
-   "released": "2025-10-29",
-   "intelligence": null,
-   "coding": null,
-   "agentic": null,
-   "tps": null
-  },
-  {
-   "name": "KAT Coder Pro V2",
-   "slug": "kat-coder-pro-v2",
-   "creator": "KwaiKAT",
-   "released": "2026-03-27",
-   "intelligence": null,
-   "coding": null,
-   "agentic": null,
-   "tps": null
-  },
-  {
-   "name": "Qwen3 Coder Next",
-   "slug": "qwen3-coder-next",
-   "creator": "Alibaba",
-   "released": "2026-02-03",
-   "intelligence": null,
-   "coding": null,
-   "agentic": null,
-   "tps": null
-  },
-  {
-   "name": "GPT-5.1 Codex mini (High)",
-   "slug": "gpt-5-1-codex-mini",
-   "creator": "OpenAI",
-   "released": "2025-11-13",
    "intelligence": null,
    "coding": null,
    "agentic": null,
