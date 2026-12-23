@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-22T14:14:02.009Z",
+ "fetched": "2026-12-23T13:57:38.271Z",
  "source": "Artificial Analysis",
  "models": [
   {
@@ -2893,16 +2893,6 @@
    "tps": null
   },
   {
-   "name": "GPT-6.3 Astra (Max, Default System Prompt)",
-   "slug": "gpt-6-3-astra-default-system-prompt",
-   "creator": "OpenAI",
-   "released": "2026-12-11",
-   "intelligence": null,
-   "coding": null,
-   "agentic": null,
-   "tps": null
-  },
-  {
    "name": "Astra for Law 6.2 (Max)",
    "slug": "astra-for-law-6-2",
    "creator": "OpenAI",
@@ -5143,7 +5133,7 @@
    "tps": null
   },
   {
-   "name": "Kimi K3.2 Flash",
+   "name": "Kimi K3.2 Flash (Max)",
    "slug": "kimi-k3-2-flash",
    "creator": "Kimi",
    "released": "2026-12-21",
@@ -7997,6 +7987,16 @@
    "slug": "tulu3-405b",
    "creator": "Allen Institute for AI",
    "released": "2025-01-30",
+   "intelligence": null,
+   "coding": null,
+   "agentic": null,
+   "tps": null
+  },
+  {
+   "name": "MiniMax-M2",
+   "slug": "minimax-m2",
+   "creator": "MiniMax",
+   "released": "2025-10-26",
    "intelligence": null,
    "coding": null,
    "agentic": null,
