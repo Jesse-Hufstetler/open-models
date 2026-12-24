@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-23T13:57:38.271Z",
+ "fetched": "2026-12-24T14:00:05.984Z",
  "source": "Artificial Analysis",
  "models": [
   {
@@ -807,7 +807,7 @@
    "slug": "step-5",
    "creator": "StepFun",
    "released": "2026-11-30",
-   "intelligence": 36,
+   "intelligence": 37,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -1327,7 +1327,7 @@
    "slug": "grok-4-7-high",
    "creator": "SpaceXAI",
    "released": "2026-09-21",
-   "intelligence": 33,
+   "intelligence": 34,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -1917,7 +1917,7 @@
    "slug": "muse-wonder-high",
    "creator": "Meta",
    "released": "2026-10-12",
-   "intelligence": 36,
+   "intelligence": 37,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -2117,7 +2117,7 @@
    "slug": "gpt-6-3-astra-persistent",
    "creator": "OpenAI",
    "released": "2026-12-11",
-   "intelligence": null,
+   "intelligence": 61,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -2667,7 +2667,7 @@
    "slug": "mistral-5-0-nano",
    "creator": "Mistral",
    "released": "2026-12-17",
-   "intelligence": 33,
+   "intelligence": 34,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -3887,7 +3887,7 @@
    "slug": "subq-savant-1-5",
    "creator": "Subquadratic",
    "released": "2026-12-21",
-   "intelligence": 37,
+   "intelligence": 38,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -3977,7 +3977,7 @@
    "slug": "ling-3-2-flash",
    "creator": "InclusionAI",
    "released": "2026-12-05",
-   "intelligence": 29,
+   "intelligence": 30,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -4183,6 +4183,16 @@
    "tps": null
   },
   {
+   "name": "dfs-flash1",
+   "slug": "dfs-flash1",
+   "creator": "depthfirst",
+   "released": "2026-12-22",
+   "intelligence": null,
+   "coding": null,
+   "agentic": null,
+   "tps": null
+  },
+  {
    "name": "Mistral Small (Sep '24)",
    "slug": "mistral-small",
    "creator": "Mistral",
@@ -4337,7 +4347,7 @@
    "slug": "deepseek-v4-1-flash",
    "creator": "DeepSeek",
    "released": "2026-12-14",
-   "intelligence": 38,
+   "intelligence": 40,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -5137,7 +5147,7 @@
    "slug": "kimi-k3-2-flash",
    "creator": "Kimi",
    "released": "2026-12-21",
-   "intelligence": 43,
+   "intelligence": 44,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -7117,7 +7127,7 @@
    "slug": "gemini-4-hydrogen",
    "creator": "Google",
    "released": "2026-11-12",
-   "intelligence": 50,
+   "intelligence": 51,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -7507,7 +7517,7 @@
    "slug": "deepseek-v4-1-flash-1214-high",
    "creator": "DeepSeek",
    "released": "2026-12-14",
-   "intelligence": 36,
+   "intelligence": 37,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -7767,7 +7777,7 @@
    "slug": "muse-ember-1-1-xhigh",
    "creator": "Meta",
    "released": "2026-12-08",
-   "intelligence": 35,
+   "intelligence": 36,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -7807,7 +7817,7 @@
    "slug": "minimax-m4-low",
    "creator": "MiniMax",
    "released": "2026-12-03",
-   "intelligence": 37,
+   "intelligence": 38,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -7987,16 +7997,6 @@
    "slug": "tulu3-405b",
    "creator": "Allen Institute for AI",
    "released": "2025-01-30",
-   "intelligence": null,
-   "coding": null,
-   "agentic": null,
-   "tps": null
-  },
-  {
-   "name": "MiniMax-M2",
-   "slug": "minimax-m2",
-   "creator": "MiniMax",
-   "released": "2025-10-26",
    "intelligence": null,
    "coding": null,
    "agentic": null,
