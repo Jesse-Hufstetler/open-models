@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-25T13:58:08.128Z",
+ "fetched": "2026-12-26T13:19:54.563Z",
  "source": "Artificial Analysis",
  "models": [
   {
@@ -4593,6 +4593,16 @@
    "tps": null
   },
   {
+   "name": "Ling 3.3 Flash",
+   "slug": "ling-3-3-flash",
+   "creator": "InclusionAI",
+   "released": "2026-12-25",
+   "intelligence": 41,
+   "coding": null,
+   "agentic": null,
+   "tps": null
+  },
+  {
    "name": "GPT-5.4 nano (Medium)",
    "slug": "gpt-5-4-nano-medium",
    "creator": "OpenAI",
@@ -7987,16 +7997,6 @@
    "slug": "gemini-3-8-flash-low",
    "creator": "Google",
    "released": "2026-09-02",
-   "intelligence": null,
-   "coding": null,
-   "agentic": null,
-   "tps": null
-  },
-  {
-   "name": "Llama 3.1 Tulu3 405B",
-   "slug": "tulu3-405b",
-   "creator": "Allen Institute for AI",
-   "released": "2025-01-30",
    "intelligence": null,
    "coding": null,
    "agentic": null,
