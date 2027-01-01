@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-31T14:40:22.615Z",
+ "fetched": "2027-01-01T15:04:33.421Z",
  "source": "Artificial Analysis",
  "models": [
   {
@@ -225,7 +225,7 @@
   {
    "name": "Grok 4.20 0309 (Reasoning)",
    "slug": "grok-4-20-0309",
-   "creator": "SpaceXAI",
+   "creator": "SpaceX",
    "released": "2026-03-10",
    "intelligence": null,
    "coding": null,
@@ -465,7 +465,7 @@
   {
    "name": "Grok Build 0.1 0616",
    "slug": "grok-build-0-1-06-16",
-   "creator": "SpaceXAI",
+   "creator": "SpaceX",
    "released": "2026-06-16",
    "intelligence": null,
    "coding": null,
@@ -1095,7 +1095,7 @@
   {
    "name": "Grok 4.7 (Low)",
    "slug": "grok-4-7-low",
-   "creator": "SpaceXAI",
+   "creator": "SpaceX",
    "released": "2026-09-21",
    "intelligence": 28,
    "coding": null,
@@ -1175,7 +1175,7 @@
   {
    "name": "Grok 4.1 Fast (Reasoning)",
    "slug": "grok-4-1-fast-reasoning",
-   "creator": "SpaceXAI",
+   "creator": "SpaceX",
    "released": "2025-11-19",
    "intelligence": null,
    "coding": null,
@@ -1215,7 +1215,7 @@
   {
    "name": "Grok 3",
    "slug": "grok-3",
-   "creator": "SpaceXAI",
+   "creator": "SpaceX",
    "released": "2025-02-19",
    "intelligence": null,
    "coding": null,
@@ -1285,7 +1285,7 @@
   {
    "name": "Grok 4.6 (Medium)",
    "slug": "grok-4-6-medium",
-   "creator": "SpaceXAI",
+   "creator": "SpaceX",
    "released": "2026-08-12",
    "intelligence": null,
    "coding": null,
@@ -1345,7 +1345,7 @@
   {
    "name": "Grok 4.7 (High)",
    "slug": "grok-4-7-high",
-   "creator": "SpaceXAI",
+   "creator": "SpaceX",
    "released": "2026-09-21",
    "intelligence": 34,
    "coding": null,
@@ -1395,7 +1395,7 @@
   {
    "name": "Grok 2 (Dec '24)",
    "slug": "grok-2-1212",
-   "creator": "SpaceXAI",
+   "creator": "SpaceX",
    "released": "2024-12-12",
    "intelligence": null,
    "coding": null,
@@ -1595,7 +1595,7 @@
   {
    "name": "Grok 4 Fast (Non-reasoning)",
    "slug": "grok-4-fast",
-   "creator": "SpaceXAI",
+   "creator": "SpaceX",
    "released": "2025-09-19",
    "intelligence": null,
    "coding": null,
@@ -2575,7 +2575,7 @@
   {
    "name": "Grok 4.1 Fast (Non-reasoning)",
    "slug": "grok-4-1-fast",
-   "creator": "SpaceXAI",
+   "creator": "SpaceX",
    "released": "2025-11-19",
    "intelligence": null,
    "coding": null,
@@ -2615,7 +2615,7 @@
   {
    "name": "Grok-1",
    "slug": "grok-1",
-   "creator": "SpaceXAI",
+   "creator": "SpaceX",
    "released": "2024-03-17",
    "intelligence": null,
    "coding": null,
@@ -2755,7 +2755,7 @@
   {
    "name": "Grok 4.20 0309 (Non-reasoning)",
    "slug": "grok-4-20-0309-non-reasoning",
-   "creator": "SpaceXAI",
+   "creator": "SpaceX",
    "released": "2026-03-10",
    "intelligence": null,
    "coding": null,
@@ -2905,7 +2905,7 @@
   {
    "name": "Grok 4 Fast (Reasoning)",
    "slug": "grok-4-fast-reasoning",
-   "creator": "SpaceXAI",
+   "creator": "SpaceX",
    "released": "2025-09-19",
    "intelligence": null,
    "coding": null,
@@ -2975,7 +2975,7 @@
   {
    "name": "Grok 4.7 (Xhigh)",
    "slug": "grok-4-7",
-   "creator": "SpaceXAI",
+   "creator": "SpaceX",
    "released": "2026-09-21",
    "intelligence": 34,
    "coding": null,
@@ -3275,7 +3275,7 @@
   {
    "name": "Grok 4.3 (Medium)",
    "slug": "grok-4-3-medium",
-   "creator": "SpaceXAI",
+   "creator": "SpaceX",
    "released": "2026-04-30",
    "intelligence": null,
    "coding": null,
@@ -3295,7 +3295,7 @@
   {
    "name": "Grok 4",
    "slug": "grok-4",
-   "creator": "SpaceXAI",
+   "creator": "SpaceX",
    "released": "2025-07-10",
    "intelligence": null,
    "coding": null,
@@ -3445,7 +3445,7 @@
   {
    "name": "Grok 4.20 0309 v2 (Non-reasoning)",
    "slug": "grok-4-20-non-reasoning",
-   "creator": "SpaceXAI",
+   "creator": "SpaceX",
    "released": "2026-04-07",
    "intelligence": null,
    "coding": null,
@@ -4155,7 +4155,7 @@
   {
    "name": "Grok 4.5 (High)",
    "slug": "grok-4-5",
-   "creator": "SpaceXAI",
+   "creator": "SpaceX",
    "released": "2026-07-08",
    "intelligence": null,
    "coding": null,
@@ -4218,6 +4218,16 @@
    "creator": "Google",
    "released": "2025-02-25",
    "intelligence": null,
+   "coding": null,
+   "agentic": null,
+   "tps": null
+  },
+  {
+   "name": "Grok 5 (High)",
+   "slug": "grok-5-high",
+   "creator": "SpaceX",
+   "released": "2026-12-31",
+   "intelligence": 60,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -4935,7 +4945,7 @@
   {
    "name": "Grok 4.3 (Non-reasoning)",
    "slug": "grok-4-3-non-reasoning",
-   "creator": "SpaceXAI",
+   "creator": "SpaceX",
    "released": "2026-04-30",
    "intelligence": null,
    "coding": null,
@@ -5055,7 +5065,7 @@
   {
    "name": "Grok 4.3 (High)",
    "slug": "grok-4-3",
-   "creator": "SpaceXAI",
+   "creator": "SpaceX",
    "released": "2026-04-30",
    "intelligence": null,
    "coding": null,
@@ -5335,7 +5345,7 @@
   {
    "name": "Grok Beta",
    "slug": "grok-beta",
-   "creator": "SpaceXAI",
+   "creator": "SpaceX",
    "released": "2024-08-13",
    "intelligence": null,
    "coding": null,
@@ -5345,7 +5355,7 @@
   {
    "name": "Grok Code Fast 1",
    "slug": "grok-code-fast-1",
-   "creator": "SpaceXAI",
+   "creator": "SpaceX",
    "released": "2025-08-28",
    "intelligence": null,
    "coding": null,
@@ -5548,6 +5558,16 @@
    "creator": "Anthropic",
    "released": "2025-05-22",
    "intelligence": null,
+   "coding": null,
+   "agentic": null,
+   "tps": null
+  },
+  {
+   "name": "Grok 5 (Medium)",
+   "slug": "grok-5-medium",
+   "creator": "SpaceX",
+   "released": "2026-12-31",
+   "intelligence": 57,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -6333,6 +6353,16 @@
    "tps": null
   },
   {
+   "name": "Grok 5 (Max)",
+   "slug": "grok-5",
+   "creator": "SpaceX",
+   "released": "2026-12-31",
+   "intelligence": 60,
+   "coding": null,
+   "agentic": null,
+   "tps": null
+  },
+  {
    "name": "MiMo-V2-Flash (Reasoning)",
    "slug": "mimo-v2-flash-reasoning",
    "creator": "Xiaomi",
@@ -6375,7 +6405,7 @@
   {
    "name": "Grok 4.6 (Low)",
    "slug": "grok-4-6-low",
-   "creator": "SpaceXAI",
+   "creator": "SpaceX",
    "released": "2026-08-12",
    "intelligence": null,
    "coding": null,
@@ -6388,6 +6418,16 @@
    "creator": "OpenAI",
    "released": "2024-11-20",
    "intelligence": null,
+   "coding": null,
+   "agentic": null,
+   "tps": null
+  },
+  {
+   "name": "Grok 5 (Low)",
+   "slug": "grok-5-low",
+   "creator": "SpaceX",
+   "released": "2026-12-31",
+   "intelligence": 48,
    "coding": null,
    "agentic": null,
    "tps": null
@@ -6535,7 +6575,7 @@
   {
    "name": "Grok 4.20 0309 v2 (Reasoning)",
    "slug": "grok-4-20",
-   "creator": "SpaceXAI",
+   "creator": "SpaceX",
    "released": "2026-04-07",
    "intelligence": null,
    "coding": null,
@@ -6635,7 +6675,7 @@
   {
    "name": "Grok 4.6 (High)",
    "slug": "grok-4-6",
-   "creator": "SpaceXAI",
+   "creator": "SpaceX",
    "released": "2026-08-12",
    "intelligence": null,
    "coding": null,
@@ -7085,7 +7125,7 @@
   {
    "name": "Grok 4.6 (Xhigh)",
    "slug": "grok-4-6-xhigh",
-   "creator": "SpaceXAI",
+   "creator": "SpaceX",
    "released": "2026-08-12",
    "intelligence": null,
    "coding": null,
@@ -7795,7 +7835,7 @@
   {
    "name": "Grok 3 Reasoning Beta",
    "slug": "grok-3-reasoning",
-   "creator": "SpaceXAI",
+   "creator": "SpaceX",
    "released": "2025-02-19",
    "intelligence": null,
    "coding": null,
@@ -7957,46 +7997,6 @@
    "slug": "claude-4-1-opus",
    "creator": "Anthropic",
    "released": "2025-08-05",
-   "intelligence": null,
-   "coding": null,
-   "agentic": null,
-   "tps": null
-  },
-  {
-   "name": "Claude Opus 5.5 (High, Default Fallback)",
-   "slug": "claude-opus-5-5-high",
-   "creator": "Anthropic",
-   "released": "2026-09-22",
-   "intelligence": 48,
-   "coding": null,
-   "agentic": null,
-   "tps": null
-  },
-  {
-   "name": "Qwen3 30B A3B (Non-reasoning)",
-   "slug": "qwen3-30b-a3b-instruct",
-   "creator": "Alibaba",
-   "released": "2025-04-28",
-   "intelligence": null,
-   "coding": null,
-   "agentic": null,
-   "tps": null
-  },
-  {
-   "name": "Qwen3.6 Plus",
-   "slug": "qwen3-6-plus",
-   "creator": "Alibaba",
-   "released": "2026-04-02",
-   "intelligence": null,
-   "coding": null,
-   "agentic": null,
-   "tps": null
-  },
-  {
-   "name": "Agnes 2.5 Pro Beta",
-   "slug": "agnes-2-5-pro-beta",
-   "creator": "Sapiens AI",
-   "released": "2026-08-26",
    "intelligence": null,
    "coding": null,
    "agentic": null,
